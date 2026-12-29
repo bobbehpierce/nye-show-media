@@ -23,7 +23,8 @@ media/
     └── stingers/
 ```
 
-## Push Renders & Regenerate `manifest.json`
+## Push Renders & Regenerate `manifest.json` (Blender MCP Agent One-Liner)
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\push_media.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File "D:\Users\bobbe\OneDrive\Pictures\Graphic Design\Blender\Projects\Studio\Personal\NYE_Mapper\nye-show-media\push_media.ps1" -Message "Auto-push NYE renders"
 ```
+`Mapper.exe v2.0` polls `https://raw.githubusercontent.com/bobbehpierce/nye-show-media/main/manifest.json` every **15 seconds** (default ON), resolves the live `main` commit SHA to bypass Fastly's 300s branch cache, atomically downloads changed SHA-256 files into `NYE_Show_Portable\media\`, and hot-swaps WebGL2 textures live without resetting warps, edge blends, masks, or layer offsets.
