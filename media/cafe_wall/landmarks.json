@@ -73,7 +73,7 @@
       "id": "door_c_tl",
       "label": "Center Door Top-Left",
       "group": "doors",
-      "layer": "CAFE_02_DOORS_AND_SIGNAGE_RGBA.png",
+      "layer": "ALL",
       "u": 0.43473,
       "v": 0.70001
     },
@@ -81,7 +81,7 @@
       "id": "door_c_tr",
       "label": "Center Door Top-Right",
       "group": "doors",
-      "layer": "CAFE_02_DOORS_AND_SIGNAGE_RGBA.png",
+      "layer": "ALL",
       "u": 0.5479,
       "v": 0.70001
     },
@@ -89,7 +89,7 @@
       "id": "door_r_tl",
       "label": "Right Door Top-Left",
       "group": "doors",
-      "layer": "CAFE_02_DOORS_AND_SIGNAGE_RGBA.png",
+      "layer": "ALL",
       "u": 0.82096,
       "v": 0.70001
     },
@@ -97,7 +97,7 @@
       "id": "door_r_tr",
       "label": "Right Door Top-Right",
       "group": "doors",
-      "layer": "CAFE_02_DOORS_AND_SIGNAGE_RGBA.png",
+      "layer": "ALL",
       "u": 0.93234,
       "v": 0.70001
     },
@@ -105,7 +105,7 @@
       "id": "win_1f_tri_tl",
       "label": "1F Triple Window Top-Left",
       "group": "windows",
-      "layer": "CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
+      "layer": "ALL",
       "u": 0.14192,
       "v": 0.70001
     },
@@ -113,7 +113,7 @@
       "id": "win_1f_tri_tr",
       "label": "1F Triple Window Top-Right",
       "group": "windows",
-      "layer": "CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
+      "layer": "ALL",
       "u": 0.32515,
       "v": 0.70001
     },
@@ -121,7 +121,7 @@
       "id": "win_1f_tri_bl",
       "label": "1F Triple Window Bottom-Left",
       "group": "windows",
-      "layer": "CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
+      "layer": "ALL",
       "u": 0.14192,
       "v": 0.91585
     },
@@ -129,7 +129,7 @@
       "id": "win_1f_r_tl",
       "label": "1F Right Window Top-Left",
       "group": "windows",
-      "layer": "CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
+      "layer": "ALL",
       "u": 0.64132,
       "v": 0.70001
     },
@@ -137,7 +137,7 @@
       "id": "win_2f_l_tl",
       "label": "2F Left Window Top-Left",
       "group": "windows",
-      "layer": "CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
+      "layer": "ALL",
       "u": 0.22814,
       "v": 0.34172
     },
@@ -145,7 +145,7 @@
       "id": "win_2f_l_bl",
       "label": "2F Left Window Bottom-Left",
       "group": "windows",
-      "layer": "CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
+      "layer": "ALL",
       "u": 0.22814,
       "v": 0.57051
     },
@@ -153,7 +153,7 @@
       "id": "win_2f_r_tr",
       "label": "2F Right Window Top-Right",
       "group": "windows",
-      "layer": "CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
+      "layer": "ALL",
       "u": 0.77246,
       "v": 0.34172
     },
@@ -161,7 +161,7 @@
       "id": "win_2f_r_br",
       "label": "2F Right Window Bottom-Right",
       "group": "windows",
-      "layer": "CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
+      "layer": "ALL",
       "u": 0.77246,
       "v": 0.57051
     },
@@ -169,7 +169,7 @@
       "id": "awning_bot_l",
       "label": "Awning Valance Bottom-Left",
       "group": "signs",
-      "layer": "CAFE_01_AWNING_AND_FLORALS_RGBA.png",
+      "layer": "ALL",
       "u": 0.0,
       "v": 0.72159
     },
@@ -177,7 +177,7 @@
       "id": "awning_bot_r",
       "label": "Awning Valance Bottom-Right",
       "group": "signs",
-      "layer": "CAFE_01_AWNING_AND_FLORALS_RGBA.png",
+      "layer": "ALL",
       "u": 1.0,
       "v": 0.72159
     }

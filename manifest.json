@@ -1,15 +1,15 @@
 {
-    "version":  "2026-12-30T15:15:54Z",
-    "generatedAtMs":  1798643754158,
+    "version":  "2026-12-30T15:33:50Z",
+    "generatedAtMs":  1798644830724,
     "baseUrl":  "https://raw.githubusercontent.com/bobbehpierce/nye-show-media/main/media",
     "fileCount":  21,
     "files":  [
                   {
                       "path":  "alley_wall/landmarks.json",
                       "repoPath":  "media/alley_wall/landmarks.json",
-                      "sha256":  "9c9d7ce7e2ce52a83135d66d98dd2c78d165721fa8998f1ae7bc3a57052fa784",
-                      "size":  5522,
-                      "updatedAt":  "2026-12-30T15:15:03Z"
+                      "sha256":  "8fd86007523d73b8ba2171bc67eeece2798bc7e2f399d14c99a658584299f1a2",
+                      "size":  4862,
+                      "updatedAt":  "2026-12-30T15:23:46Z"
                   },
                   {
                       "path":  "alley_wall/layers/ALLEY_00_BASE_STUCCO_AND_DRESSING_WIN_RGBA.png",
@@ -42,9 +42,9 @@
                   {
                       "path":  "cafe_wall/landmarks.json",
                       "repoPath":  "media/cafe_wall/landmarks.json",
-                      "sha256":  "cbe97fdf8c6964054924e33a1f692bb4ab8084091eec8565e35675af2ef13274",
-                      "size":  5477,
-                      "updatedAt":  "2026-12-30T15:15:03Z"
+                      "sha256":  "58d06710115bec6909c846878743cbaceb5ffc6e37baf6b70c4f8c868309bdc2",
+                      "size":  5017,
+                      "updatedAt":  "2026-12-30T15:23:46Z"
                   },
                   {
                       "path":  "cafe_wall/layers/CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
@@ -79,7 +79,7 @@
                       "repoPath":  "media/panel_b/landmarks.json",
                       "sha256":  "cd0d5f7b2bea7a4b559b4b5ae605929022c0c2902120f27486d19dd1dd52c678",
                       "size":  4869,
-                      "updatedAt":  "2026-12-30T15:15:03Z"
+                      "updatedAt":  "2026-12-30T15:23:46Z"
                   },
                   {
                       "path":  "panel_b/layers/PANEL_00_BASE_WALL_AND_SKY.mp4",

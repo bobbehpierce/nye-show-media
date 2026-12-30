@@ -57,7 +57,7 @@
       "id": "cornice_tl",
       "label": "Portico Cornice Top-Left",
       "group": "doors",
-      "layer": "ALLEY_01_STAGE_DOOR_PORTICO_AND_EXIT_RGBA.png",
+      "layer": "ALL",
       "u": 0.13734,
       "v": 0.5007
     },
@@ -65,7 +65,7 @@
       "id": "cornice_tr",
       "label": "Portico Cornice Top-Right",
       "group": "doors",
-      "layer": "ALLEY_01_STAGE_DOOR_PORTICO_AND_EXIT_RGBA.png",
+      "layer": "ALL",
       "u": 0.83624,
       "v": 0.5007
     },
@@ -73,7 +73,7 @@
       "id": "door_tl",
       "label": "Double Door Opening Top-Left",
       "group": "doors",
-      "layer": "ALLEY_01_STAGE_DOOR_PORTICO_AND_EXIT_RGBA.png",
+      "layer": "ALL",
       "u": 0.24301,
       "v": 0.57487
     },
@@ -81,7 +81,7 @@
       "id": "door_tr",
       "label": "Double Door Opening Top-Right",
       "group": "doors",
-      "layer": "ALLEY_01_STAGE_DOOR_PORTICO_AND_EXIT_RGBA.png",
+      "layer": "ALL",
       "u": 0.73058,
       "v": 0.57487
     },
@@ -89,7 +89,7 @@
       "id": "door_bl",
       "label": "Double Door Threshold Bottom-Left",
       "group": "doors",
-      "layer": "ALLEY_01_STAGE_DOOR_PORTICO_AND_EXIT_RGBA.png",
+      "layer": "ALL",
       "u": 0.24301,
       "v": 1.0
     },
@@ -97,7 +97,7 @@
       "id": "door_br",
       "label": "Double Door Threshold Bottom-Right",
       "group": "doors",
-      "layer": "ALLEY_01_STAGE_DOOR_PORTICO_AND_EXIT_RGBA.png",
+      "layer": "ALL",
       "u": 0.73058,
       "v": 1.0
     },
@@ -105,7 +105,7 @@
       "id": "win_tl",
       "label": "Upper Window Top-Left",
       "group": "windows",
-      "layer": "ALLEY_00_BASE_STUCCO_AND_DRESSING_WIN_RGBA.png",
+      "layer": "ALL",
       "u": 0.38867,
       "v": 0.09246
     },
@@ -113,7 +113,7 @@
       "id": "win_tr",
       "label": "Upper Window Top-Right",
       "group": "windows",
-      "layer": "ALLEY_00_BASE_STUCCO_AND_DRESSING_WIN_RGBA.png",
+      "layer": "ALL",
       "u": 0.59246,
       "v": 0.09246
     },
@@ -121,7 +121,7 @@
       "id": "win_bl",
       "label": "Upper Window Bottom-Left",
       "group": "windows",
-      "layer": "ALLEY_00_BASE_STUCCO_AND_DRESSING_WIN_RGBA.png",
+      "layer": "ALL",
       "u": 0.38867,
       "v": 0.35779
     },
@@ -129,7 +129,7 @@
       "id": "win_br",
       "label": "Upper Window Bottom-Right",
       "group": "windows",
-      "layer": "ALLEY_00_BASE_STUCCO_AND_DRESSING_WIN_RGBA.png",
+      "layer": "ALL",
       "u": 0.59246,
       "v": 0.35779
     },
@@ -137,7 +137,7 @@
       "id": "exit_tl",
       "label": "EXIT Sign Housing Top-Left",
       "group": "signs",
-      "layer": "ALLEY_01_STAGE_DOOR_PORTICO_AND_EXIT_RGBA.png",
+      "layer": "ALL",
       "u": 0.44226,
       "v": 0.42352
     },
@@ -145,7 +145,7 @@
       "id": "exit_tr",
       "label": "EXIT Sign Housing Top-Right",
       "group": "signs",
-      "layer": "ALLEY_01_STAGE_DOOR_PORTICO_AND_EXIT_RGBA.png",
+      "layer": "ALL",
       "u": 0.53132,
       "v": 0.42352
     },
@@ -153,7 +153,7 @@
       "id": "vent_tl",
       "label": "Right Vent Frame Top-Left",
       "group": "signs",
-      "layer": "ALLEY_02_VENT_GRILLE_AND_POSTERS_RGBA.png",
+      "layer": "ALL",
       "u": 0.72982,
       "v": 0.19497
     },
@@ -161,7 +161,7 @@
       "id": "vent_tr",
       "label": "Right Vent Frame Top-Right",
       "group": "signs",
-      "layer": "ALLEY_02_VENT_GRILLE_AND_POSTERS_RGBA.png",
+      "layer": "ALL",
       "u": 0.97587,
       "v": 0.19497
     },
@@ -169,7 +169,7 @@
       "id": "vent_bl",
       "label": "Right Vent Frame Bottom-Left",
       "group": "signs",
-      "layer": "ALLEY_02_VENT_GRILLE_AND_POSTERS_RGBA.png",
+      "layer": "ALL",
       "u": 0.72982,
       "v": 0.38492
     },
@@ -177,7 +177,7 @@
       "id": "vent_br",
       "label": "Right Vent Frame Bottom-Right",
       "group": "signs",
-      "layer": "ALLEY_02_VENT_GRILLE_AND_POSTERS_RGBA.png",
+      "layer": "ALL",
       "u": 0.97587,
       "v": 0.38492
     }
