@@ -1,89 +1,115 @@
-{
-  "wall_id": "panel_b",
-  "resolution": [
-    1920,
-    1080
-  ],
-  "points": [
-    {
-      "id": "top_outer_l",
-      "label": "Top Soffit Outer Left",
-      "group": "master_map",
-      "layer": "ALL",
-      "u": 0.1872,
-      "v": 0.1154
-    },
-    {
-      "id": "top_outer_r",
-      "label": "Top Soffit Outer Right",
-      "group": "master_map",
-      "layer": "ALL",
-      "u": 0.8128,
-      "v": 0.1154
-    },
-    {
-      "id": "wall_top_l",
-      "label": "Inner Wall Top Left",
-      "group": "master_map",
-      "layer": "ALL",
-      "u": 0.2307,
-      "v": 0.1682
-    },
-    {
-      "id": "wall_top_r",
-      "label": "Inner Wall Top Right",
-      "group": "master_map",
-      "layer": "ALL",
-      "u": 0.7693,
-      "v": 0.1682
-    },
-    {
-      "id": "roof_top_l",
-      "label": "Roof Ridge Left",
-      "group": "master_map",
-      "layer": "ALL",
-      "u": 0.2065,
-      "v": 0.4874
-    },
-    {
-      "id": "roof_top_r",
-      "label": "Roof Ridge Right",
-      "group": "master_map",
-      "layer": "ALL",
-      "u": 0.7935,
-      "v": 0.4874
-    },
-    {
-      "id": "roof_bot_l",
-      "label": "Roof Eave Bottom Left",
-      "group": "master_map",
-      "layer": "ALL",
-      "u": 0.0601,
-      "v": 0.8845
-    },
-    {
-      "id": "roof_bot_r",
-      "label": "Roof Eave Bottom Right",
-      "group": "master_map",
-      "layer": "ALL",
-      "u": 0.9399,
-      "v": 0.8845
-    },
-    {
-      "id": "mid_notch_l",
-      "label": "Left Side Building Notch",
-      "group": "master_map",
-      "layer": "ALL",
-      "u": 0.1641,
-      "v": 0.3863
-    },
-    {
-      "id": "mid_notch_r",
-      "label": "Right Side Building Notch",
-      "group": "master_map",
-      "layer": "ALL",
-      "u": 0.8497,
-      "v": 0.5472
-    }
-  ]
+﻿{
+    "wall_id":  "panel_b",
+    "resolution":  [
+                       1920,
+                       1080
+                   ],
+    "points":  [
+                   {
+                       "id":  "top_outer_l",
+                       "label":  "Top Soffit Outer Left",
+                       "group":  "master_map",
+                       "layer":  "ALL",
+                       "u":  0.1872,
+                       "v":  0.1154
+                   },
+                   {
+                       "id":  "top_outer_r",
+                       "label":  "Top Soffit Outer Right",
+                       "group":  "master_map",
+                       "layer":  "ALL",
+                       "u":  0.8128,
+                       "v":  0.1154
+                   },
+                   {
+                       "id":  "wall_top_l",
+                       "label":  "Inner Wall Top Left",
+                       "group":  "master_map",
+                       "layer":  "ALL",
+                       "u":  0.2307,
+                       "v":  0.1682
+                   },
+                   {
+                       "id":  "wall_top_r",
+                       "label":  "Inner Wall Top Right",
+                       "group":  "master_map",
+                       "layer":  "ALL",
+                       "u":  0.7693,
+                       "v":  0.1682
+                   },
+                   {
+                       "id":  "roof_top_l",
+                       "label":  "Roof Ridge Left",
+                       "group":  "master_map",
+                       "layer":  "ALL",
+                       "u":  0.2065,
+                       "v":  0.4874
+                   },
+                   {
+                       "id":  "roof_top_r",
+                       "label":  "Roof Ridge Right",
+                       "group":  "master_map",
+                       "layer":  "ALL",
+                       "u":  0.7935,
+                       "v":  0.4874
+                   },
+                   {
+                       "id":  "roof_bot_l",
+                       "label":  "Roof Eave Bottom Left",
+                       "group":  "master_map",
+                       "layer":  "ALL",
+                       "u":  0.0601,
+                       "v":  0.8845
+                   },
+                   {
+                       "id":  "roof_bot_r",
+                       "label":  "Roof Eave Bottom Right",
+                       "group":  "master_map",
+                       "layer":  "ALL",
+                       "u":  0.9399,
+                       "v":  0.8845
+                   },
+                   {
+                       "id":  "mid_notch_l",
+                       "label":  "Left Side Building Notch",
+                       "group":  "master_map",
+                       "layer":  "ALL",
+                       "u":  0.1641,
+                       "v":  0.3863
+                   },
+                   {
+                       "id":  "mid_notch_r",
+                       "label":  "Right Side Building Notch",
+                       "group":  "master_map",
+                       "layer":  "ALL",
+                       "u":  0.8497,
+                       "v":  0.5472
+                   }
+               ],
+    "guidelines":  [
+                       [
+                           "top_outer_l",
+                           "top_outer_r"
+                       ],
+                       [
+                           "wall_top_l",
+                           "wall_top_r"
+                       ],
+                       [
+                           "roof_top_l",
+                           "roof_top_r"
+                       ],
+                       [
+                           "roof_bot_l",
+                           "roof_bot_r"
+                       ],
+                       [
+                           "top_outer_l",
+                           "roof_bot_l"
+                       ],
+                       [
+                           "top_outer_r",
+                           "roof_bot_r"
+                       ]
+                   ]
 }

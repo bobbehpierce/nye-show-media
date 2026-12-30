@@ -1,8 +1,8 @@
 {
-    "version":  "2026-12-30T23:44:11Z",
-    "generatedAtMs":  1798674251911,
+    "version":  "2026-12-30T23:45:20Z",
+    "generatedAtMs":  1798674320003,
     "baseUrl":  "https://raw.githubusercontent.com/bobbehpierce/nye-show-media/main/media",
-    "fileCount":  20,
+    "fileCount":  10,
     "files":  [
                   {
                       "path":  "alley_wall/landmarks.json",
@@ -56,90 +56,20 @@
                   {
                       "path":  "panel_b/landmarks.json",
                       "repoPath":  "media/panel_b/landmarks.json",
-                      "sha256":  "824e33ae3f47a50fd018e36bc59989e1518781642b9474920042a2634d17c995",
-                      "size":  1845,
-                      "updatedAt":  "2026-12-30T23:23:11Z"
+                      "sha256":  "b8384d6095e96d0ecc8158c71cf15c0f51d3e3fe407ba05ce33286dfccd80e51",
+                      "size":  4169,
+                      "updatedAt":  "2026-12-30T23:45:19Z"
                   },
                   {
-                      "path":  "panel_b/layers/PANEL_00_BASE_WALL_AND_SKY.mp4",
-                      "repoPath":  "media/panel_b/layers/PANEL_00_BASE_WALL_AND_SKY.mp4",
-                      "sha256":  "2c39a34174010a3151f3de4fb9304842b3840ae00fcac7999ed88e25b933d353",
-                      "size":  34479043,
-                      "updatedAt":  "2026-12-30T00:41:50Z"
-                  },
-                  {
-                      "path":  "panel_b/layers/PANEL_00_BASE_WALL_AND_SKY_RGBA.png",
-                      "repoPath":  "media/panel_b/layers/PANEL_00_BASE_WALL_AND_SKY_RGBA.png",
-                      "sha256":  "621f2a1e8ca2b3887551319cf2e89891db9262b1c433f236757a18d299d38a37",
-                      "size":  3621577,
-                      "updatedAt":  "2026-12-29T21:26:51Z"
-                  },
-                  {
-                      "path":  "panel_b/layers/PANEL_01_ENTRANCE_PORTICO_RGBA.png",
-                      "repoPath":  "media/panel_b/layers/PANEL_01_ENTRANCE_PORTICO_RGBA.png",
-                      "sha256":  "f4390058b3ae4c1362c1ea325604b0bb21c5915918a61dbce2fcf90a4a416525",
-                      "size":  874059,
-                      "updatedAt":  "2026-12-29T21:26:53Z"
-                  },
-                  {
-                      "path":  "panel_b/layers/PANEL_02_WALL_POSTERS_RGBA.png",
-                      "repoPath":  "media/panel_b/layers/PANEL_02_WALL_POSTERS_RGBA.png",
-                      "sha256":  "694b626a3bbf98790fd13548e6a6fa4e444262190eb02c0b3a19ec3b855ddae2",
-                      "size":  186918,
-                      "updatedAt":  "2026-12-29T21:28:33Z"
-                  },
-                  {
-                      "path":  "panel_b/layers/PANEL_02A_POSTER_LeftWing_RGBA.png",
-                      "repoPath":  "media/panel_b/layers/PANEL_02A_POSTER_LeftWing_RGBA.png",
-                      "sha256":  "9b399b391f755341894e259d2442dadfc010886619928d3c6da689626d1e341e",
-                      "size":  89247,
-                      "updatedAt":  "2026-12-29T21:43:32Z"
-                  },
-                  {
-                      "path":  "panel_b/layers/PANEL_02B_POSTER_PromLeft_RGBA.png",
-                      "repoPath":  "media/panel_b/layers/PANEL_02B_POSTER_PromLeft_RGBA.png",
-                      "sha256":  "85d6603e0c6652e273324a75a0b73367b4eef44012de06da8d3c63ec9ed6e6df",
-                      "size":  78506,
-                      "updatedAt":  "2026-12-29T21:43:32Z"
-                  },
-                  {
-                      "path":  "panel_b/layers/PANEL_02C_POSTER_CenterLarge_RGBA.png",
-                      "repoPath":  "media/panel_b/layers/PANEL_02C_POSTER_CenterLarge_RGBA.png",
-                      "sha256":  "30a3f2405bb4bad63526d33f94b9fe936371fb79d6b4f39b2206d256bcb14439",
-                      "size":  126435,
-                      "updatedAt":  "2026-12-29T21:43:33Z"
-                  },
-                  {
-                      "path":  "panel_b/layers/PANEL_02D_POSTER_PromRight_RGBA.png",
-                      "repoPath":  "media/panel_b/layers/PANEL_02D_POSTER_PromRight_RGBA.png",
-                      "sha256":  "a6042703c71e152234e48fbc1bfeeb8d7717151410423ef8baec195c22032a8d",
-                      "size":  90045,
-                      "updatedAt":  "2026-12-29T21:43:33Z"
-                  },
-                  {
-                      "path":  "panel_b/layers/PANEL_03_LEANING_AFRAME_RGBA.png",
-                      "repoPath":  "media/panel_b/layers/PANEL_03_LEANING_AFRAME_RGBA.png",
-                      "sha256":  "98033f4eaad102c25273521088cfaac272f8f29f287110e642d9fe2cd275fd90",
-                      "size":  96350,
-                      "updatedAt":  "2026-12-29T21:26:55Z"
-                  },
-                  {
-                      "path":  "panel_b/layers/PANEL_04_REAL_LAMP_OVERLAY_RGBA.png",
-                      "repoPath":  "media/panel_b/layers/PANEL_04_REAL_LAMP_OVERLAY_RGBA.png",
-                      "sha256":  "dade88dc4dda3722840672fff01fcae81dffe052e205aa9c6ff518401d231529",
-                      "size":  108949,
-                      "updatedAt":  "2026-12-29T21:13:42Z"
-                  },
-                  {
-                      "path":  "panel_b/layers/PANEL_B_01_SIGN_HERO.mp4",
-                      "repoPath":  "media/panel_b/layers/PANEL_B_01_SIGN_HERO.mp4",
+                      "path":  "panel_b/layers/PANEL_00_BASE_MOULIN_ROUGE_SIGN.mp4",
+                      "repoPath":  "media/panel_b/layers/PANEL_00_BASE_MOULIN_ROUGE_SIGN.mp4",
                       "sha256":  "9666f9046aed19dc7431d12f6bac37b31ecbafbdf30b73bf6cd4399f2c8d2b3b",
                       "size":  5457381,
                       "updatedAt":  "2026-12-30T23:31:11Z"
                   },
                   {
-                      "path":  "panel_b/layers/PANEL_B_02_LIGHT_CAST.mp4",
-                      "repoPath":  "media/panel_b/layers/PANEL_B_02_LIGHT_CAST.mp4",
+                      "path":  "panel_b/layers/PANEL_01_LIGHT_CAST_FX_BLACK.mp4",
+                      "repoPath":  "media/panel_b/layers/PANEL_01_LIGHT_CAST_FX_BLACK.mp4",
                       "sha256":  "be08010201ec6ff8321c5fa0ed16928fda141b4e21f90507553879414cd828bf",
                       "size":  841517,
                       "updatedAt":  "2026-12-30T23:44:08Z"
