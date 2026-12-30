@@ -1,36 +1,36 @@
 {
-    "version":  "2026-12-30T01:16:09Z",
-    "generatedAtMs":  1798593369300,
+    "version":  "2026-12-30T01:52:51Z",
+    "generatedAtMs":  1798595571443,
     "baseUrl":  "https://raw.githubusercontent.com/bobbehpierce/nye-show-media/main/media",
     "fileCount":  17,
     "files":  [
                   {
                       "path":  "alley_wall/layers/ALLEY_00_BASE_STUCCO_AND_DRESSING_WIN_RGBA.png",
                       "repoPath":  "media/alley_wall/layers/ALLEY_00_BASE_STUCCO_AND_DRESSING_WIN_RGBA.png",
-                      "sha256":  "4e1ecb6372e7aea2e96062e223a9b87e522e7b58ebba0e0c16fcdb08aa93f41d",
-                      "size":  4189372,
-                      "updatedAt":  "2026-12-30T00:33:37Z"
+                      "sha256":  "f12b0631470db3df20b905b755a8f7b6e5cc05238ba3210e4ff3bab889801a04",
+                      "size":  4518438,
+                      "updatedAt":  "2026-12-30T01:51:31Z"
                   },
                   {
                       "path":  "alley_wall/layers/ALLEY_01_STAGE_DOOR_PORTICO_AND_EXIT_RGBA.png",
                       "repoPath":  "media/alley_wall/layers/ALLEY_01_STAGE_DOOR_PORTICO_AND_EXIT_RGBA.png",
-                      "sha256":  "0a8e4d9bec04b1bc7db023b84f1f8b40352967355a48936fab53ca204dc05f6d",
-                      "size":  2966735,
-                      "updatedAt":  "2026-12-30T00:33:38Z"
+                      "sha256":  "a9c1614492b6bb755328934ebf6d75c7ade5478bea78bcbd8247c25137fc33fa",
+                      "size":  2686441,
+                      "updatedAt":  "2026-12-30T01:51:32Z"
                   },
                   {
                       "path":  "alley_wall/layers/ALLEY_02_VENT_GRILLE_AND_POSTERS_RGBA.png",
                       "repoPath":  "media/alley_wall/layers/ALLEY_02_VENT_GRILLE_AND_POSTERS_RGBA.png",
-                      "sha256":  "f99cca2c8941e92a6485fcf5466e12ddc5929363673d7f741f4443445cb33a8b",
-                      "size":  2791492,
-                      "updatedAt":  "2026-12-30T00:33:39Z"
+                      "sha256":  "642edb267cc02f86c283d8d65472cbac15dc91cc72b73205282339ee7c803b23",
+                      "size":  1700468,
+                      "updatedAt":  "2026-12-30T01:51:33Z"
                   },
                   {
                       "path":  "alley_wall/layers/ALLEY_03_GAS_SCONCES_AND_WINDOW_FX_BLACK.mp4",
                       "repoPath":  "media/alley_wall/layers/ALLEY_03_GAS_SCONCES_AND_WINDOW_FX_BLACK.mp4",
-                      "sha256":  "eba67a990c0962fe73a481bce29f26aca059ec763306fc75efa77db9f8410649",
-                      "size":  1046973,
-                      "updatedAt":  "2026-12-30T00:34:27Z"
+                      "sha256":  "295dcf3cfcaca5e89f3513dd8dd7fd3a472ea8edf73f37f9c6d007ed83890f05",
+                      "size":  3242575,
+                      "updatedAt":  "2026-12-30T01:52:07Z"
                   },
                   {
                       "path":  "cafe_wall/layers/CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
