@@ -1,379 +1,89 @@
 {
   "wall_id": "panel_b",
   "resolution": [
-    1856,
-    1920
+    1920,
+    1080
   ],
   "points": [
     {
-      "id": "wall_tl",
-      "label": "Upper Wall Top-Left (27'1\")",
-      "group": "wall_bounds",
+      "id": "top_outer_l",
+      "label": "Top Soffit Outer Left",
+      "group": "master_map",
       "layer": "ALL",
-      "u": 0.0,
-      "v": 0.0
+      "u": 0.1872,
+      "v": 0.1154
     },
     {
-      "id": "wall_tr",
-      "label": "Upper Wall Top-Right (27'1\")",
-      "group": "wall_bounds",
+      "id": "top_outer_r",
+      "label": "Top Soffit Outer Right",
+      "group": "master_map",
       "layer": "ALL",
-      "u": 1.0,
-      "v": 0.0
+      "u": 0.8128,
+      "v": 0.1154
     },
     {
-      "id": "wall_bl",
-      "label": "Stone Base Bottom-Left",
-      "group": "wall_bounds",
+      "id": "wall_top_l",
+      "label": "Inner Wall Top Left",
+      "group": "master_map",
       "layer": "ALL",
-      "u": 0.0,
-      "v": 1.0
+      "u": 0.2307,
+      "v": 0.1682
     },
     {
-      "id": "wall_br",
-      "label": "Stone Base Bottom-Right",
-      "group": "wall_bounds",
+      "id": "wall_top_r",
+      "label": "Inner Wall Top Right",
+      "group": "master_map",
       "layer": "ALL",
-      "u": 1.0,
-      "v": 1.0
+      "u": 0.7693,
+      "v": 0.1682
     },
     {
-      "id": "roof_break_l",
-      "label": "Roof Break Left (18'3\")",
-      "group": "roof",
+      "id": "roof_top_l",
+      "label": "Roof Ridge Left",
+      "group": "master_map",
       "layer": "ALL",
-      "u": 0.0,
-      "v": 0.32671
+      "u": 0.2065,
+      "v": 0.4874
     },
     {
-      "id": "roof_break_r",
-      "label": "Roof Break Right (18'3\")",
-      "group": "roof",
+      "id": "roof_top_r",
+      "label": "Roof Ridge Right",
+      "group": "master_map",
       "layer": "ALL",
-      "u": 1.0,
-      "v": 0.32671
+      "u": 0.7935,
+      "v": 0.4874
     },
     {
-      "id": "stone_eave_l",
-      "label": "Stone Eave Left (9'4\")",
-      "group": "roof",
+      "id": "roof_bot_l",
+      "label": "Roof Eave Bottom Left",
+      "group": "master_map",
       "layer": "ALL",
-      "u": 0.0,
-      "v": 0.65791
+      "u": 0.0601,
+      "v": 0.8845
     },
     {
-      "id": "stone_eave_r",
-      "label": "Stone Eave Right (9'4\")",
-      "group": "roof",
+      "id": "roof_bot_r",
+      "label": "Roof Eave Bottom Right",
+      "group": "master_map",
       "layer": "ALL",
-      "u": 1.0,
-      "v": 0.65791
+      "u": 0.9399,
+      "v": 0.8845
     },
     {
-      "id": "door_wood_tl",
-      "label": "FO #7 Wood Surround Top-Left",
-      "group": "doors",
+      "id": "mid_notch_l",
+      "label": "Left Side Building Notch",
+      "group": "master_map",
       "layer": "ALL",
-      "u": 0.09149,
-      "v": 0.69926
+      "u": 0.1641,
+      "v": 0.3863
     },
     {
-      "id": "door_wood_tr",
-      "label": "FO #7 Wood Surround Top-Right",
-      "group": "doors",
+      "id": "mid_notch_r",
+      "label": "Right Side Building Notch",
+      "group": "master_map",
       "layer": "ALL",
-      "u": 0.40279,
-      "v": 0.69926
-    },
-    {
-      "id": "door_mid_t",
-      "label": "FO #7 Door Center Seam Top",
-      "group": "doors",
-      "layer": "ALL",
-      "u": 0.24714,
-      "v": 0.7408
-    },
-    {
-      "id": "door_mid_b",
-      "label": "FO #7 Door Center Seam Bottom",
-      "group": "doors",
-      "layer": "ALL",
-      "u": 0.24714,
-      "v": 1.0
-    },
-    {
-      "id": "marquee_zone_tl",
-      "label": "Marquee Zone Top-Left",
-      "group": "signs",
-      "layer": "ALL",
-      "u": 0.0235,
-      "v": 0.00677
-    },
-    {
-      "id": "marquee_zone_tr",
-      "label": "Marquee Zone Top-Right",
-      "group": "signs",
-      "layer": "ALL",
-      "u": 0.9765,
-      "v": 0.00677
-    },
-    {
-      "id": "marquee_zone_br",
-      "label": "Marquee Zone Bottom-Right",
-      "group": "signs",
-      "layer": "ALL",
-      "u": 0.9765,
-      "v": 0.32615
-    },
-    {
-      "id": "marquee_zone_bl",
-      "label": "Marquee Zone Bottom-Left",
-      "group": "signs",
-      "layer": "ALL",
-      "u": 0.0235,
-      "v": 0.32615
-    },
-    {
-      "id": "hvac_tl",
-      "label": "HVAC Grille Top-Left",
-      "group": "signs",
-      "layer": "ALL",
-      "u": 0.36077,
-      "v": 0.22794
-    },
-    {
-      "id": "hvac_tr",
-      "label": "HVAC Grille Top-Right",
-      "group": "signs",
-      "layer": "ALL",
-      "u": 0.67513,
-      "v": 0.22794
-    },
-    {
-      "id": "hvac_br",
-      "label": "HVAC Grille Bottom-Right",
-      "group": "signs",
-      "layer": "ALL",
-      "u": 0.67513,
-      "v": 0.31249
-    },
-    {
-      "id": "hvac_bl",
-      "label": "HVAC Grille Bottom-Left",
-      "group": "signs",
-      "layer": "ALL",
-      "u": 0.36077,
-      "v": 0.31249
-    },
-    {
-      "id": "door_fo7_tl",
-      "label": "FO #7 Door Top-Left",
-      "group": "doors",
-      "layer": "ALL",
-      "u": 0.12969,
-      "v": 0.7408
-    },
-    {
-      "id": "door_fo7_tr",
-      "label": "FO #7 Door Top-Right",
-      "group": "doors",
-      "layer": "ALL",
-      "u": 0.36459,
-      "v": 0.7408
-    },
-    {
-      "id": "door_fo7_br",
-      "label": "FO #7 Door Bottom-Right",
-      "group": "doors",
-      "layer": "ALL",
-      "u": 0.36459,
-      "v": 1.0
-    },
-    {
-      "id": "door_fo7_bl",
-      "label": "FO #7 Door Bottom-Left",
-      "group": "doors",
-      "layer": "ALL",
-      "u": 0.12969,
-      "v": 1.0
-    },
-    {
-      "id": "win_1_tl",
-      "label": "Lower Window 1 Top-Left",
-      "group": "windows",
-      "layer": "ALL",
-      "u": 0.54641,
-      "v": 0.73415
-    },
-    {
-      "id": "win_1_tr",
-      "label": "Lower Window 1 Top-Right",
-      "group": "windows",
-      "layer": "ALL",
-      "u": 0.64457,
-      "v": 0.73415
-    },
-    {
-      "id": "win_1_br",
-      "label": "Lower Window 1 Bottom-Right",
-      "group": "windows",
-      "layer": "ALL",
-      "u": 0.64457,
-      "v": 0.90917
-    },
-    {
-      "id": "win_1_bl",
-      "label": "Lower Window 1 Bottom-Left",
-      "group": "windows",
-      "layer": "ALL",
-      "u": 0.54641,
-      "v": 0.90917
-    },
-    {
-      "id": "win_2_tl",
-      "label": "Lower Window 2 Top-Left",
-      "group": "windows",
-      "layer": "ALL",
-      "u": 0.81951,
-      "v": 0.73415
-    },
-    {
-      "id": "win_2_tr",
-      "label": "Lower Window 2 Top-Right",
-      "group": "windows",
-      "layer": "ALL",
-      "u": 0.91768,
-      "v": 0.73415
-    },
-    {
-      "id": "win_2_br",
-      "label": "Lower Window 2 Bottom-Right",
-      "group": "windows",
-      "layer": "ALL",
-      "u": 0.91768,
-      "v": 0.90917
-    },
-    {
-      "id": "win_2_bl",
-      "label": "Lower Window 2 Bottom-Left",
-      "group": "windows",
-      "layer": "ALL",
-      "u": 0.81951,
-      "v": 0.90917
+      "u": 0.8497,
+      "v": 0.5472
     }
-  ],
-  "guidelines": [
-    [
-      "wall_tl",
-      "wall_tr"
-    ],
-    [
-      "wall_tr",
-      "wall_br"
-    ],
-    [
-      "wall_br",
-      "wall_bl"
-    ],
-    [
-      "wall_bl",
-      "wall_tl"
-    ],
-    [
-      "roof_break_l",
-      "roof_break_r"
-    ],
-    [
-      "stone_eave_l",
-      "stone_eave_r"
-    ],
-    [
-      "door_wood_tl",
-      "door_wood_tr"
-    ],
-    [
-      "door_mid_t",
-      "door_mid_b"
-    ],
-    [
-      "marquee_zone_tl",
-      "marquee_zone_tr"
-    ],
-    [
-      "marquee_zone_tr",
-      "marquee_zone_br"
-    ],
-    [
-      "marquee_zone_br",
-      "marquee_zone_bl"
-    ],
-    [
-      "marquee_zone_bl",
-      "marquee_zone_tl"
-    ],
-    [
-      "hvac_tl",
-      "hvac_tr"
-    ],
-    [
-      "hvac_tr",
-      "hvac_br"
-    ],
-    [
-      "hvac_br",
-      "hvac_bl"
-    ],
-    [
-      "hvac_bl",
-      "hvac_tl"
-    ],
-    [
-      "door_fo7_tl",
-      "door_fo7_tr"
-    ],
-    [
-      "door_fo7_tr",
-      "door_fo7_br"
-    ],
-    [
-      "door_fo7_br",
-      "door_fo7_bl"
-    ],
-    [
-      "door_fo7_bl",
-      "door_fo7_tl"
-    ],
-    [
-      "win_1_tl",
-      "win_1_tr"
-    ],
-    [
-      "win_1_tr",
-      "win_1_br"
-    ],
-    [
-      "win_1_br",
-      "win_1_bl"
-    ],
-    [
-      "win_1_bl",
-      "win_1_tl"
-    ],
-    [
-      "win_2_tl",
-      "win_2_tr"
-    ],
-    [
-      "win_2_tr",
-      "win_2_br"
-    ],
-    [
-      "win_2_br",
-      "win_2_bl"
-    ],
-    [
-      "win_2_bl",
-      "win_2_tl"
-    ]
   ]
 }

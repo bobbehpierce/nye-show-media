@@ -1,8 +1,8 @@
 {
-    "version":  "2026-12-30T20:14:54Z",
-    "generatedAtMs":  1798661694524,
+    "version":  "2026-12-30T23:44:11Z",
+    "generatedAtMs":  1798674251911,
     "baseUrl":  "https://raw.githubusercontent.com/bobbehpierce/nye-show-media/main/media",
-    "fileCount":  18,
+    "fileCount":  20,
     "files":  [
                   {
                       "path":  "alley_wall/landmarks.json",
@@ -56,9 +56,9 @@
                   {
                       "path":  "panel_b/landmarks.json",
                       "repoPath":  "media/panel_b/landmarks.json",
-                      "sha256":  "ac3f37bb6e3b6e8bcf3929c08c7a35e9e0adfcf810611544c5e60d7f60137835",
-                      "size":  7239,
-                      "updatedAt":  "2026-12-30T19:12:32Z"
+                      "sha256":  "824e33ae3f47a50fd018e36bc59989e1518781642b9474920042a2634d17c995",
+                      "size":  1845,
+                      "updatedAt":  "2026-12-30T23:23:11Z"
                   },
                   {
                       "path":  "panel_b/layers/PANEL_00_BASE_WALL_AND_SKY.mp4",
@@ -129,6 +129,20 @@
                       "sha256":  "dade88dc4dda3722840672fff01fcae81dffe052e205aa9c6ff518401d231529",
                       "size":  108949,
                       "updatedAt":  "2026-12-29T21:13:42Z"
+                  },
+                  {
+                      "path":  "panel_b/layers/PANEL_B_01_SIGN_HERO.mp4",
+                      "repoPath":  "media/panel_b/layers/PANEL_B_01_SIGN_HERO.mp4",
+                      "sha256":  "9666f9046aed19dc7431d12f6bac37b31ecbafbdf30b73bf6cd4399f2c8d2b3b",
+                      "size":  5457381,
+                      "updatedAt":  "2026-12-30T23:31:11Z"
+                  },
+                  {
+                      "path":  "panel_b/layers/PANEL_B_02_LIGHT_CAST.mp4",
+                      "repoPath":  "media/panel_b/layers/PANEL_B_02_LIGHT_CAST.mp4",
+                      "sha256":  "be08010201ec6ff8321c5fa0ed16928fda141b4e21f90507553879414cd828bf",
+                      "size":  841517,
+                      "updatedAt":  "2026-12-30T23:44:08Z"
                   }
               ]
 }
