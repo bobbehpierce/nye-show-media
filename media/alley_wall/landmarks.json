@@ -54,6 +54,54 @@
       "v": 0.02171
     },
     {
+      "id": "pil_l_tl",
+      "label": "Left Pilaster Outer Top",
+      "group": "doors",
+      "layer": "ALL",
+      "u": 0.16225,
+      "v": 0.57487
+    },
+    {
+      "id": "pil_l_bl",
+      "label": "Left Pilaster Outer Bottom",
+      "group": "doors",
+      "layer": "ALL",
+      "u": 0.16225,
+      "v": 1.0
+    },
+    {
+      "id": "pil_r_tr",
+      "label": "Right Pilaster Outer Top",
+      "group": "doors",
+      "layer": "ALL",
+      "u": 0.81133,
+      "v": 0.57487
+    },
+    {
+      "id": "pil_r_br",
+      "label": "Right Pilaster Outer Bottom",
+      "group": "doors",
+      "layer": "ALL",
+      "u": 0.81133,
+      "v": 1.0
+    },
+    {
+      "id": "door_mid_t",
+      "label": "Double Door Seam Top",
+      "group": "doors",
+      "layer": "ALL",
+      "u": 0.48679,
+      "v": 0.57487
+    },
+    {
+      "id": "door_mid_b",
+      "label": "Double Door Seam Bottom",
+      "group": "doors",
+      "layer": "ALL",
+      "u": 0.48679,
+      "v": 1.0
+    },
+    {
       "id": "cornice_tl",
       "label": "Portico Cornice Top-Left",
       "group": "doors",
@@ -68,6 +116,22 @@
       "layer": "ALL",
       "u": 0.83624,
       "v": 0.5007
+    },
+    {
+      "id": "cornice_br",
+      "label": "Portico Cornice Bottom-Right",
+      "group": "doors",
+      "layer": "ALL",
+      "u": 0.83624,
+      "v": 0.52603
+    },
+    {
+      "id": "cornice_bl",
+      "label": "Portico Cornice Bottom-Left",
+      "group": "doors",
+      "layer": "ALL",
+      "u": 0.13734,
+      "v": 0.52603
     },
     {
       "id": "door_tl",
@@ -86,19 +150,19 @@
       "v": 0.57487
     },
     {
-      "id": "door_bl",
-      "label": "Double Door Threshold Bottom-Left",
-      "group": "doors",
-      "layer": "ALL",
-      "u": 0.24301,
-      "v": 1.0
-    },
-    {
       "id": "door_br",
-      "label": "Double Door Threshold Bottom-Right",
+      "label": "Double Door Opening Bottom-Right",
       "group": "doors",
       "layer": "ALL",
       "u": 0.73058,
+      "v": 1.0
+    },
+    {
+      "id": "door_bl",
+      "label": "Double Door Opening Bottom-Left",
+      "group": "doors",
+      "layer": "ALL",
+      "u": 0.24301,
       "v": 1.0
     },
     {
@@ -118,19 +182,19 @@
       "v": 0.09246
     },
     {
-      "id": "win_bl",
-      "label": "Upper Window Bottom-Left",
-      "group": "windows",
-      "layer": "ALL",
-      "u": 0.38867,
-      "v": 0.35779
-    },
-    {
       "id": "win_br",
       "label": "Upper Window Bottom-Right",
       "group": "windows",
       "layer": "ALL",
       "u": 0.59246,
+      "v": 0.35779
+    },
+    {
+      "id": "win_bl",
+      "label": "Upper Window Bottom-Left",
+      "group": "windows",
+      "layer": "ALL",
+      "u": 0.38867,
       "v": 0.35779
     },
     {
@@ -150,6 +214,22 @@
       "v": 0.42352
     },
     {
+      "id": "exit_br",
+      "label": "EXIT Sign Housing Bottom-Right",
+      "group": "signs",
+      "layer": "ALL",
+      "u": 0.53132,
+      "v": 0.5007
+    },
+    {
+      "id": "exit_bl",
+      "label": "EXIT Sign Housing Bottom-Left",
+      "group": "signs",
+      "layer": "ALL",
+      "u": 0.44226,
+      "v": 0.5007
+    },
+    {
       "id": "vent_tl",
       "label": "Right Vent Frame Top-Left",
       "group": "signs",
@@ -166,19 +246,19 @@
       "v": 0.19497
     },
     {
-      "id": "vent_bl",
-      "label": "Right Vent Frame Bottom-Left",
-      "group": "signs",
-      "layer": "ALL",
-      "u": 0.72982,
-      "v": 0.38492
-    },
-    {
       "id": "vent_br",
       "label": "Right Vent Frame Bottom-Right",
       "group": "signs",
       "layer": "ALL",
       "u": 0.97587,
+      "v": 0.38492
+    },
+    {
+      "id": "vent_bl",
+      "label": "Right Vent Frame Bottom-Left",
+      "group": "signs",
+      "layer": "ALL",
+      "u": 0.72982,
       "v": 0.38492
     }
   ],
@@ -204,24 +284,64 @@
       "roof_lip_r"
     ],
     [
+      "door_mid_t",
+      "door_mid_b"
+    ],
+    [
       "cornice_tl",
       "cornice_tr"
+    ],
+    [
+      "cornice_tr",
+      "cornice_br"
+    ],
+    [
+      "cornice_br",
+      "cornice_bl"
+    ],
+    [
+      "cornice_bl",
+      "cornice_tl"
     ],
     [
       "door_tl",
       "door_tr"
     ],
     [
-      "door_tl",
-      "door_bl"
-    ],
-    [
       "door_tr",
       "door_br"
     ],
     [
+      "door_br",
+      "door_bl"
+    ],
+    [
       "door_bl",
-      "door_br"
+      "door_tl"
+    ],
+    [
+      "pil_l_tl",
+      "door_tl"
+    ],
+    [
+      "pil_l_tl",
+      "pil_l_bl"
+    ],
+    [
+      "pil_l_bl",
+      "door_bl"
+    ],
+    [
+      "door_tr",
+      "pil_r_tr"
+    ],
+    [
+      "pil_r_tr",
+      "pil_r_br"
+    ],
+    [
+      "door_br",
+      "pil_r_br"
     ],
     [
       "win_tl",
@@ -242,6 +362,18 @@
     [
       "exit_tl",
       "exit_tr"
+    ],
+    [
+      "exit_tr",
+      "exit_br"
+    ],
+    [
+      "exit_br",
+      "exit_bl"
+    ],
+    [
+      "exit_bl",
+      "exit_tl"
     ],
     [
       "vent_tl",

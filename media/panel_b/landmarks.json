@@ -71,7 +71,7 @@
     },
     {
       "id": "marquee_zone_tl",
-      "label": "Marquee Zone Top-Left (Inside Pilaster L)",
+      "label": "Marquee Zone Top-Left",
       "group": "signs",
       "layer": "ALL",
       "u": 0.04642,
@@ -79,26 +79,26 @@
     },
     {
       "id": "marquee_zone_tr",
-      "label": "Marquee Zone Top-Right (Inside Pilaster R)",
+      "label": "Marquee Zone Top-Right",
       "group": "signs",
       "layer": "ALL",
       "u": 0.95358,
       "v": 0.0
     },
     {
-      "id": "marquee_zone_bl",
-      "label": "Marquee Zone Bottom-Left (Inside Pilaster L)",
-      "group": "signs",
-      "layer": "ALL",
-      "u": 0.04642,
-      "v": 0.42769
-    },
-    {
       "id": "marquee_zone_br",
-      "label": "Marquee Zone Bottom-Right (Inside Pilaster R)",
+      "label": "Marquee Zone Bottom-Right",
       "group": "signs",
       "layer": "ALL",
       "u": 0.95358,
+      "v": 0.42769
+    },
+    {
+      "id": "marquee_zone_bl",
+      "label": "Marquee Zone Bottom-Left",
+      "group": "signs",
+      "layer": "ALL",
+      "u": 0.04642,
       "v": 0.42769
     },
     {
@@ -118,6 +118,22 @@
       "v": 0.34831
     },
     {
+      "id": "hvac_br",
+      "label": "HVAC Grille Bottom-Right",
+      "group": "signs",
+      "layer": "ALL",
+      "u": 0.65056,
+      "v": 0.41477
+    },
+    {
+      "id": "hvac_bl",
+      "label": "HVAC Grille Bottom-Left",
+      "group": "signs",
+      "layer": "ALL",
+      "u": 0.34499,
+      "v": 0.41477
+    },
+    {
       "id": "door_fo7_tl",
       "label": "FO #7 Door Top-Left",
       "group": "doors",
@@ -134,19 +150,19 @@
       "v": 0.72308
     },
     {
-      "id": "door_fo7_bl",
-      "label": "FO #7 Door Bottom-Left",
-      "group": "doors",
-      "layer": "ALL",
-      "u": 0.14382,
-      "v": 1.0
-    },
-    {
       "id": "door_fo7_br",
       "label": "FO #7 Door Bottom-Right",
       "group": "doors",
       "layer": "ALL",
       "u": 0.373,
+      "v": 1.0
+    },
+    {
+      "id": "door_fo7_bl",
+      "label": "FO #7 Door Bottom-Left",
+      "group": "doors",
+      "layer": "ALL",
+      "u": 0.14382,
       "v": 1.0
     },
     {
@@ -158,11 +174,27 @@
       "v": 0.73046
     },
     {
+      "id": "win_1_tr",
+      "label": "Lower Window 1 Top-Right",
+      "group": "windows",
+      "layer": "ALL",
+      "u": 0.62891,
+      "v": 0.73046
+    },
+    {
       "id": "win_1_br",
       "label": "Lower Window 1 Bottom-Right",
       "group": "windows",
       "layer": "ALL",
       "u": 0.62891,
+      "v": 0.90769
+    },
+    {
+      "id": "win_1_bl",
+      "label": "Lower Window 1 Bottom-Left",
+      "group": "windows",
+      "layer": "ALL",
+      "u": 0.51432,
       "v": 0.90769
     },
     {
@@ -174,11 +206,27 @@
       "v": 0.73046
     },
     {
+      "id": "win_2_tr",
+      "label": "Lower Window 2 Top-Right",
+      "group": "windows",
+      "layer": "ALL",
+      "u": 0.86573,
+      "v": 0.73046
+    },
+    {
       "id": "win_2_br",
       "label": "Lower Window 2 Bottom-Right",
       "group": "windows",
       "layer": "ALL",
       "u": 0.86573,
+      "v": 0.90769
+    },
+    {
+      "id": "win_2_bl",
+      "label": "Lower Window 2 Bottom-Left",
+      "group": "windows",
+      "layer": "ALL",
+      "u": 0.75114,
       "v": 0.90769
     }
   ],
@@ -228,6 +276,18 @@
       "hvac_tr"
     ],
     [
+      "hvac_tr",
+      "hvac_br"
+    ],
+    [
+      "hvac_br",
+      "hvac_bl"
+    ],
+    [
+      "hvac_bl",
+      "hvac_tl"
+    ],
+    [
       "door_fo7_tl",
       "door_fo7_tr"
     ],
@@ -242,6 +302,38 @@
     [
       "door_fo7_bl",
       "door_fo7_tl"
+    ],
+    [
+      "win_1_tl",
+      "win_1_tr"
+    ],
+    [
+      "win_1_tr",
+      "win_1_br"
+    ],
+    [
+      "win_1_br",
+      "win_1_bl"
+    ],
+    [
+      "win_1_bl",
+      "win_1_tl"
+    ],
+    [
+      "win_2_tl",
+      "win_2_tr"
+    ],
+    [
+      "win_2_tr",
+      "win_2_br"
+    ],
+    [
+      "win_2_br",
+      "win_2_bl"
+    ],
+    [
+      "win_2_bl",
+      "win_2_tl"
     ]
   ]
 }

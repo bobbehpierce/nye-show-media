@@ -1,15 +1,15 @@
 {
-    "version":  "2026-12-30T15:33:50Z",
-    "generatedAtMs":  1798644830724,
+    "version":  "2026-12-30T15:53:16Z",
+    "generatedAtMs":  1798645996015,
     "baseUrl":  "https://raw.githubusercontent.com/bobbehpierce/nye-show-media/main/media",
     "fileCount":  21,
     "files":  [
                   {
                       "path":  "alley_wall/landmarks.json",
                       "repoPath":  "media/alley_wall/landmarks.json",
-                      "sha256":  "8fd86007523d73b8ba2171bc67eeece2798bc7e2f399d14c99a658584299f1a2",
-                      "size":  4862,
-                      "updatedAt":  "2026-12-30T15:23:46Z"
+                      "sha256":  "b70b40ce5b457ab348aaf4f8614669cadbafc17c3aea996e692d83927e5eaa8d",
+                      "size":  7279,
+                      "updatedAt":  "2026-12-30T15:52:00Z"
                   },
                   {
                       "path":  "alley_wall/layers/ALLEY_00_BASE_STUCCO_AND_DRESSING_WIN_RGBA.png",
@@ -42,9 +42,9 @@
                   {
                       "path":  "cafe_wall/landmarks.json",
                       "repoPath":  "media/cafe_wall/landmarks.json",
-                      "sha256":  "58d06710115bec6909c846878743cbaceb5ffc6e37baf6b70c4f8c868309bdc2",
-                      "size":  5017,
-                      "updatedAt":  "2026-12-30T15:23:46Z"
+                      "sha256":  "41bb440c58bc691753f7107981d0682a2cc6205bcb4476a0cf011515f7c30e78",
+                      "size":  16701,
+                      "updatedAt":  "2026-12-30T15:52:00Z"
                   },
                   {
                       "path":  "cafe_wall/layers/CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
@@ -77,9 +77,9 @@
                   {
                       "path":  "panel_b/landmarks.json",
                       "repoPath":  "media/panel_b/landmarks.json",
-                      "sha256":  "cd0d5f7b2bea7a4b559b4b5ae605929022c0c2902120f27486d19dd1dd52c678",
-                      "size":  4869,
-                      "updatedAt":  "2026-12-30T15:23:46Z"
+                      "sha256":  "0110ba3ae3ee0eaaa82dc1c6c22d229e37976c53d28280f07ece93f71845bd32",
+                      "size":  6402,
+                      "updatedAt":  "2026-12-30T15:52:00Z"
                   },
                   {
                       "path":  "panel_b/layers/PANEL_00_BASE_WALL_AND_SKY.mp4",
