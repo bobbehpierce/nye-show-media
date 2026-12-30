@@ -1,6 +1,6 @@
 {
-    "version":  "2026-12-30T19:56:04Z",
-    "generatedAtMs":  1798660564283,
+    "version":  "2026-12-30T19:59:27Z",
+    "generatedAtMs":  1798660767455,
     "baseUrl":  "https://raw.githubusercontent.com/bobbehpierce/nye-show-media/main/media",
     "fileCount":  21,
     "files":  [
@@ -42,9 +42,9 @@
                   {
                       "path":  "cafe_wall/landmarks.json",
                       "repoPath":  "media/cafe_wall/landmarks.json",
-                      "sha256":  "f52f2c49aa44ce2c1a3cd26a69373f4b8644b46ea77f1d03c50941bdb63c6d32",
-                      "size":  7344,
-                      "updatedAt":  "2026-12-30T19:55:43Z"
+                      "sha256":  "eb58839b0a448c1eaebab5cd8f101ddad5588a33d16eb1e8802fc2f218daa1f7",
+                      "size":  8390,
+                      "updatedAt":  "2026-12-30T19:59:01Z"
                   },
                   {
                       "path":  "cafe_wall/layers/CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
