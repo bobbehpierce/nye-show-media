@@ -1,8 +1,8 @@
 {
-    "version":  "2026-12-30T01:52:51Z",
-    "generatedAtMs":  1798595571443,
+    "version":  "2026-12-30T02:05:59Z",
+    "generatedAtMs":  1798596359897,
     "baseUrl":  "https://raw.githubusercontent.com/bobbehpierce/nye-show-media/main/media",
-    "fileCount":  17,
+    "fileCount":  18,
     "files":  [
                   {
                       "path":  "alley_wall/layers/ALLEY_00_BASE_STUCCO_AND_DRESSING_WIN_RGBA.png",
@@ -52,6 +52,13 @@
                       "sha256":  "0b1593e0767100e35f54f6d067ec4ec53b8fd39c944821cc671647857895bf03",
                       "size":  1841405,
                       "updatedAt":  "2026-12-30T01:15:42Z"
+                  },
+                  {
+                      "path":  "cafe_wall/layers/CAFE_03_WARM_LANTERNS_FX_BLACK.mp4",
+                      "repoPath":  "media/cafe_wall/layers/CAFE_03_WARM_LANTERNS_FX_BLACK.mp4",
+                      "sha256":  "0e5086df87e089805c25c87dadfae0f80615e5445db1934a6afa9fd9d37486ba",
+                      "size":  1028259,
+                      "updatedAt":  "2026-12-30T00:23:07Z"
                   },
                   {
                       "path":  "panel_b/layers/PANEL_00_BASE_WALL_AND_SKY.mp4",
