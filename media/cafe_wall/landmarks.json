@@ -2,814 +2,322 @@
   "wall_id": "cafe_wall",
   "resolution": [
     1920,
-    1598
+    740
   ],
   "points": [
     {
-      "id": "roof_ridge_l",
-      "label": "Roof Ridge Left",
+      "id": "roof_tl",
+      "label": "Roof Top-Left",
       "group": "roof",
       "layer": "ALL",
-      "u": 0.03162,
-      "v": 0.0
+      "u": 0.03303,
+      "v": 0.00029
     },
     {
-      "id": "roof_ridge_r",
-      "label": "Roof Ridge Right",
+      "id": "roof_tr",
+      "label": "Roof Top-Right",
       "group": "roof",
       "layer": "ALL",
-      "u": 0.96838,
-      "v": 0.0
+      "u": 0.96697,
+      "v": 0.00029
     },
     {
-      "id": "roof_bot_l",
-      "label": "Roof Bottom Left",
+      "id": "notch_l_bl",
+      "label": "Left Beam Notch Bottom-Left",
+      "group": "roof",
+      "layer": "ALL",
+      "u": 0.05999,
+      "v": 0.10871
+    },
+    {
+      "id": "notch_l_br",
+      "label": "Left Beam Notch Bottom-Right",
+      "group": "roof",
+      "layer": "ALL",
+      "u": 0.09099,
+      "v": 0.10871
+    },
+    {
+      "id": "notch_r_bl",
+      "label": "Right Beam Notch Bottom-Left",
+      "group": "roof",
+      "layer": "ALL",
+      "u": 0.90687,
+      "v": 0.12358
+    },
+    {
+      "id": "notch_r_br",
+      "label": "Right Beam Notch Bottom-Right",
+      "group": "roof",
+      "layer": "ALL",
+      "u": 0.93586,
+      "v": 0.12358
+    },
+    {
+      "id": "roof_eave_l",
+      "label": "Roof Eave Tip Left",
       "group": "roof",
       "layer": "ALL",
       "u": 0.0,
-      "v": 0.29107
+      "v": 0.34917
     },
     {
-      "id": "roof_bot_r",
-      "label": "Roof Bottom Right",
+      "id": "roof_eave_r",
+      "label": "Roof Eave Tip Right",
       "group": "roof",
       "layer": "ALL",
       "u": 1.0,
-      "v": 0.29107
+      "v": 0.34917
     },
     {
-      "id": "facade_2f_tl",
-      "label": "2F Facade Top-Left",
+      "id": "wall_2f_tl",
+      "label": "2F Wall Top-Left",
       "group": "wall_bounds",
       "layer": "ALL",
-      "u": 0.0,
-      "v": 0.31006
+      "u": 0.031,
+      "v": 0.34392
     },
     {
-      "id": "facade_2f_tr",
-      "label": "2F Facade Top-Right",
+      "id": "wall_2f_tr",
+      "label": "2F Wall Top-Right",
       "group": "wall_bounds",
       "layer": "ALL",
-      "u": 1.0,
-      "v": 0.31006
+      "u": 0.969,
+      "v": 0.34392
     },
     {
-      "id": "overhang_l",
-      "label": "2F Overhang Break Left",
+      "id": "wall_2f_bl",
+      "label": "2F Wall Bottom-Left",
       "group": "wall_bounds",
       "layer": "ALL",
-      "u": 0.0,
-      "v": 0.62778
+      "u": 0.031,
+      "v": 0.99971
     },
     {
-      "id": "overhang_r",
-      "label": "2F Overhang Break Right",
+      "id": "wall_2f_br",
+      "label": "2F Wall Bottom-Right",
       "group": "wall_bounds",
       "layer": "ALL",
-      "u": 1.0,
-      "v": 0.62778
+      "u": 0.969,
+      "v": 0.99971
     },
     {
-      "id": "wall_bl",
-      "label": "1F Facade Bottom-Left",
-      "group": "wall_bounds",
-      "layer": "ALL",
-      "u": 0.0,
-      "v": 1.0
-    },
-    {
-      "id": "wall_br",
-      "label": "1F Facade Bottom-Right",
-      "group": "wall_bounds",
-      "layer": "ALL",
-      "u": 1.0,
-      "v": 1.0
-    },
-    {
-      "id": "win_2f_l_tl",
-      "label": "2F Left Window Top-Left",
+      "id": "win_l_shut_l_t",
+      "label": "Left Win Outer Shutter L Top",
       "group": "windows",
       "layer": "ALL",
-      "u": 0.22814,
-      "v": 0.34172
+      "u": 0.18906,
+      "v": 0.39726
     },
     {
-      "id": "win_2f_l_tr",
-      "label": "2F Left Window Top-Right",
+      "id": "win_l_shut_l_b",
+      "label": "Left Win Outer Shutter L Bottom",
       "group": "windows",
       "layer": "ALL",
-      "u": 0.33952,
-      "v": 0.34172
+      "u": 0.18906,
+      "v": 0.8397
     },
     {
-      "id": "win_2f_l_br",
-      "label": "2F Left Window Bottom-Right",
+      "id": "win_l_glass_l_t",
+      "label": "Left Win Frame Left Top",
       "group": "windows",
       "layer": "ALL",
-      "u": 0.33952,
-      "v": 0.57051
+      "u": 0.23354,
+      "v": 0.39726
     },
     {
-      "id": "win_2f_l_bl",
-      "label": "2F Left Window Bottom-Left",
+      "id": "win_l_glass_l_b",
+      "label": "Left Win Frame Left Bottom",
       "group": "windows",
       "layer": "ALL",
-      "u": 0.22814,
-      "v": 0.57051
+      "u": 0.23354,
+      "v": 0.8397
     },
     {
-      "id": "win_2f_r_tl",
-      "label": "2F Right Window Top-Left",
+      "id": "win_l_glass_r_t",
+      "label": "Left Win Frame Right Top",
       "group": "windows",
       "layer": "ALL",
-      "u": 0.66108,
-      "v": 0.34172
+      "u": 0.36363,
+      "v": 0.39726
     },
     {
-      "id": "win_2f_r_tr",
-      "label": "2F Right Window Top-Right",
+      "id": "win_l_glass_r_b",
+      "label": "Left Win Frame Right Bottom",
       "group": "windows",
       "layer": "ALL",
-      "u": 0.77246,
-      "v": 0.34172
+      "u": 0.36363,
+      "v": 0.8397
     },
     {
-      "id": "win_2f_r_br",
-      "label": "2F Right Window Bottom-Right",
+      "id": "win_l_shut_r_t",
+      "label": "Left Win Outer Shutter R Top",
       "group": "windows",
       "layer": "ALL",
-      "u": 0.77246,
-      "v": 0.57051
+      "u": 0.41114,
+      "v": 0.39726
     },
     {
-      "id": "win_2f_r_bl",
-      "label": "2F Right Window Bottom-Left",
+      "id": "win_l_shut_r_b",
+      "label": "Left Win Outer Shutter R Bottom",
       "group": "windows",
       "layer": "ALL",
-      "u": 0.66108,
-      "v": 0.57051
+      "u": 0.41114,
+      "v": 0.8397
     },
     {
-      "id": "win_1f_tri_tl",
-      "label": "1F Triple Window Top-Left",
+      "id": "win_r_shut_l_t",
+      "label": "Right Win Outer Shutter L Top",
       "group": "windows",
       "layer": "ALL",
-      "u": 0.14192,
-      "v": 0.70001
+      "u": 0.59919,
+      "v": 0.39726
     },
     {
-      "id": "win_1f_tri_tr",
-      "label": "1F Triple Window Top-Right",
+      "id": "win_r_shut_l_b",
+      "label": "Right Win Outer Shutter L Bottom",
       "group": "windows",
       "layer": "ALL",
-      "u": 0.32515,
-      "v": 0.70001
+      "u": 0.59919,
+      "v": 0.8397
     },
     {
-      "id": "win_1f_tri_br",
-      "label": "1F Triple Window Bottom-Right",
+      "id": "win_r_glass_l_t",
+      "label": "Right Win Frame Left Top",
       "group": "windows",
       "layer": "ALL",
-      "u": 0.32515,
-      "v": 0.91585
+      "u": 0.64671,
+      "v": 0.39726
     },
     {
-      "id": "win_1f_tri_bl",
-      "label": "1F Triple Window Bottom-Left",
+      "id": "win_r_glass_l_b",
+      "label": "Right Win Frame Left Bottom",
       "group": "windows",
       "layer": "ALL",
-      "u": 0.14192,
-      "v": 0.91585
+      "u": 0.64671,
+      "v": 0.8397
     },
     {
-      "id": "win_1f_r_tl",
-      "label": "1F Right Window Top-Left",
+      "id": "win_r_glass_r_t",
+      "label": "Right Win Frame Right Top",
       "group": "windows",
       "layer": "ALL",
-      "u": 0.64132,
-      "v": 0.70001
+      "u": 0.77376,
+      "v": 0.39726
     },
     {
-      "id": "win_1f_r_tr",
-      "label": "1F Right Window Top-Right",
+      "id": "win_r_glass_r_b",
+      "label": "Right Win Frame Right Bottom",
       "group": "windows",
       "layer": "ALL",
-      "u": 0.72395,
-      "v": 0.70001
+      "u": 0.77376,
+      "v": 0.8397
     },
     {
-      "id": "win_1f_r_br",
-      "label": "1F Right Window Bottom-Right",
+      "id": "win_r_shut_r_t",
+      "label": "Right Win Outer Shutter R Top",
       "group": "windows",
       "layer": "ALL",
-      "u": 0.72395,
-      "v": 0.90722
+      "u": 0.82128,
+      "v": 0.39726
     },
     {
-      "id": "win_1f_r_bl",
-      "label": "1F Right Window Bottom-Left",
+      "id": "win_r_shut_r_b",
+      "label": "Right Win Outer Shutter R Bottom",
       "group": "windows",
       "layer": "ALL",
-      "u": 0.64132,
-      "v": 0.90722
-    },
-    {
-      "id": "door_c_tl",
-      "label": "Center Door Top-Left",
-      "group": "doors",
-      "layer": "ALL",
-      "u": 0.43473,
-      "v": 0.70001
-    },
-    {
-      "id": "door_c_tr",
-      "label": "Center Door Top-Right",
-      "group": "doors",
-      "layer": "ALL",
-      "u": 0.5479,
-      "v": 0.70001
-    },
-    {
-      "id": "door_c_br",
-      "label": "Center Door Bottom-Right",
-      "group": "doors",
-      "layer": "ALL",
-      "u": 0.5479,
-      "v": 1.0
-    },
-    {
-      "id": "door_c_bl",
-      "label": "Center Door Bottom-Left",
-      "group": "doors",
-      "layer": "ALL",
-      "u": 0.43473,
-      "v": 1.0
-    },
-    {
-      "id": "door_r_tl",
-      "label": "Right Door Top-Left",
-      "group": "doors",
-      "layer": "ALL",
-      "u": 0.82096,
-      "v": 0.70001
-    },
-    {
-      "id": "door_r_tr",
-      "label": "Right Door Top-Right",
-      "group": "doors",
-      "layer": "ALL",
-      "u": 0.93234,
-      "v": 0.70001
-    },
-    {
-      "id": "door_r_br",
-      "label": "Right Door Bottom-Right",
-      "group": "doors",
-      "layer": "ALL",
-      "u": 0.93234,
-      "v": 1.0
-    },
-    {
-      "id": "door_r_bl",
-      "label": "Right Door Bottom-Left",
-      "group": "doors",
-      "layer": "ALL",
-      "u": 0.82096,
-      "v": 1.0
-    },
-    {
-      "id": "shut_2f_l_left_tl",
-      "label": "2F Left Win Shutter L Top-Left",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.16886,
-      "v": 0.34172
-    },
-    {
-      "id": "shut_2f_l_left_tr",
-      "label": "2F Left Win Shutter L Top-Right",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.21988,
-      "v": 0.34172
-    },
-    {
-      "id": "shut_2f_l_left_br",
-      "label": "2F Left Win Shutter L Bottom-Right",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.21988,
-      "v": 0.57051
-    },
-    {
-      "id": "shut_2f_l_left_bl",
-      "label": "2F Left Win Shutter L Bottom-Left",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.16886,
-      "v": 0.57051
-    },
-    {
-      "id": "shut_2f_l_right_tl",
-      "label": "2F Left Win Shutter R Top-Left",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.34778,
-      "v": 0.34172
-    },
-    {
-      "id": "shut_2f_l_right_tr",
-      "label": "2F Left Win Shutter R Top-Right",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.3988,
-      "v": 0.34172
-    },
-    {
-      "id": "shut_2f_l_right_br",
-      "label": "2F Left Win Shutter R Bottom-Right",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.3988,
-      "v": 0.57051
-    },
-    {
-      "id": "shut_2f_l_right_bl",
-      "label": "2F Left Win Shutter R Bottom-Left",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.34778,
-      "v": 0.57051
-    },
-    {
-      "id": "shut_2f_r_left_tl",
-      "label": "2F Right Win Shutter L Top-Left",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.6018,
-      "v": 0.34172
-    },
-    {
-      "id": "shut_2f_r_left_tr",
-      "label": "2F Right Win Shutter L Top-Right",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.65281,
-      "v": 0.34172
-    },
-    {
-      "id": "shut_2f_r_left_br",
-      "label": "2F Right Win Shutter L Bottom-Right",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.65281,
-      "v": 0.57051
-    },
-    {
-      "id": "shut_2f_r_left_bl",
-      "label": "2F Right Win Shutter L Bottom-Left",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.6018,
-      "v": 0.57051
-    },
-    {
-      "id": "shut_2f_r_right_tl",
-      "label": "2F Right Win Shutter R Top-Left",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.78072,
-      "v": 0.34172
-    },
-    {
-      "id": "shut_2f_r_right_tr",
-      "label": "2F Right Win Shutter R Top-Right",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.83174,
-      "v": 0.34172
-    },
-    {
-      "id": "shut_2f_r_right_br",
-      "label": "2F Right Win Shutter R Bottom-Right",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.83174,
-      "v": 0.57051
-    },
-    {
-      "id": "shut_2f_r_right_bl",
-      "label": "2F Right Win Shutter R Bottom-Left",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.78072,
-      "v": 0.57051
-    },
-    {
-      "id": "shut_1f_tri_left_tl",
-      "label": "1F Triple Win Shutter L Top-Left",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.08874,
-      "v": 0.70001
-    },
-    {
-      "id": "shut_1f_tri_left_tr",
-      "label": "1F Triple Win Shutter L Top-Right",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.13401,
-      "v": 0.70001
-    },
-    {
-      "id": "shut_1f_tri_left_br",
-      "label": "1F Triple Win Shutter L Bottom-Right",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.13401,
-      "v": 0.91585
-    },
-    {
-      "id": "shut_1f_tri_left_bl",
-      "label": "1F Triple Win Shutter L Bottom-Left",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.08874,
-      "v": 0.91585
-    },
-    {
-      "id": "shut_1f_tri_right_tl",
-      "label": "1F Triple Win Shutter R Top-Left",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.33305,
-      "v": 0.70001
-    },
-    {
-      "id": "shut_1f_tri_right_tr",
-      "label": "1F Triple Win Shutter R Top-Right",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.37832,
-      "v": 0.70001
-    },
-    {
-      "id": "shut_1f_tri_right_br",
-      "label": "1F Triple Win Shutter R Bottom-Right",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.37832,
-      "v": 0.91585
-    },
-    {
-      "id": "shut_1f_tri_right_bl",
-      "label": "1F Triple Win Shutter R Bottom-Left",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.33305,
-      "v": 0.91585
-    },
-    {
-      "id": "shut_1f_r_left_tl",
-      "label": "1F Right Win Shutter L Top-Left",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.58922,
-      "v": 0.70001
-    },
-    {
-      "id": "shut_1f_r_left_tr",
-      "label": "1F Right Win Shutter L Top-Right",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.63305,
-      "v": 0.70001
-    },
-    {
-      "id": "shut_1f_r_left_br",
-      "label": "1F Right Win Shutter L Bottom-Right",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.63305,
-      "v": 0.90722
-    },
-    {
-      "id": "shut_1f_r_left_bl",
-      "label": "1F Right Win Shutter L Bottom-Left",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.58922,
-      "v": 0.90722
-    },
-    {
-      "id": "shut_1f_r_right_tl",
-      "label": "1F Right Win Shutter R Top-Left",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.73222,
-      "v": 0.70001
-    },
-    {
-      "id": "shut_1f_r_right_tr",
-      "label": "1F Right Win Shutter R Top-Right",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.77605,
-      "v": 0.70001
-    },
-    {
-      "id": "shut_1f_r_right_br",
-      "label": "1F Right Win Shutter R Bottom-Right",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.77605,
-      "v": 0.90722
-    },
-    {
-      "id": "shut_1f_r_right_bl",
-      "label": "1F Right Win Shutter R Bottom-Left",
-      "group": "shutters",
-      "layer": "ALL",
-      "u": 0.73222,
-      "v": 0.90722
+      "u": 0.82128,
+      "v": 0.8397
     }
   ],
   "guidelines": [
     [
-      "roof_ridge_l",
-      "roof_ridge_r"
+      "roof_tl",
+      "roof_tr"
     ],
     [
-      "roof_ridge_r",
-      "roof_bot_r"
+      "roof_tl",
+      "roof_eave_l"
     ],
     [
-      "roof_bot_r",
-      "roof_bot_l"
+      "roof_tr",
+      "roof_eave_r"
     ],
     [
-      "roof_bot_l",
-      "roof_ridge_l"
+      "roof_eave_l",
+      "roof_eave_r"
     ],
     [
-      "roof_bot_l",
-      "facade_2f_tl"
+      "notch_l_bl",
+      "notch_l_br"
     ],
     [
-      "roof_bot_r",
-      "facade_2f_tr"
+      "notch_r_bl",
+      "notch_r_br"
     ],
     [
-      "facade_2f_tl",
-      "facade_2f_tr"
+      "wall_2f_tl",
+      "wall_2f_tr"
     ],
     [
-      "facade_2f_tl",
-      "overhang_l"
+      "wall_2f_tr",
+      "wall_2f_br"
     ],
     [
-      "facade_2f_tr",
-      "overhang_r"
+      "wall_2f_br",
+      "wall_2f_bl"
     ],
     [
-      "overhang_l",
-      "overhang_r"
+      "wall_2f_bl",
+      "wall_2f_tl"
     ],
     [
-      "overhang_l",
-      "wall_bl"
+      "win_l_shut_l_t",
+      "win_l_shut_r_t"
     ],
     [
-      "overhang_r",
-      "wall_br"
+      "win_l_shut_l_b",
+      "win_l_shut_r_b"
     ],
     [
-      "wall_bl",
-      "wall_br"
+      "win_l_shut_l_t",
+      "win_l_shut_l_b"
     ],
     [
-      "win_2f_l_tl",
-      "win_2f_l_tr"
+      "win_l_glass_l_t",
+      "win_l_glass_l_b"
     ],
     [
-      "win_2f_l_tr",
-      "win_2f_l_br"
+      "win_l_glass_r_t",
+      "win_l_glass_r_b"
     ],
     [
-      "win_2f_l_br",
-      "win_2f_l_bl"
+      "win_l_shut_r_t",
+      "win_l_shut_r_b"
     ],
     [
-      "win_2f_l_bl",
-      "win_2f_l_tl"
+      "win_r_shut_l_t",
+      "win_r_shut_r_t"
     ],
     [
-      "win_2f_r_tl",
-      "win_2f_r_tr"
+      "win_r_shut_l_b",
+      "win_r_shut_r_b"
     ],
     [
-      "win_2f_r_tr",
-      "win_2f_r_br"
+      "win_r_shut_l_t",
+      "win_r_shut_l_b"
     ],
     [
-      "win_2f_r_br",
-      "win_2f_r_bl"
+      "win_r_glass_l_t",
+      "win_r_glass_l_b"
     ],
     [
-      "win_2f_r_bl",
-      "win_2f_r_tl"
+      "win_r_glass_r_t",
+      "win_r_glass_r_b"
     ],
     [
-      "win_1f_tri_tl",
-      "win_1f_tri_tr"
-    ],
-    [
-      "win_1f_tri_tr",
-      "win_1f_tri_br"
-    ],
-    [
-      "win_1f_tri_br",
-      "win_1f_tri_bl"
-    ],
-    [
-      "win_1f_tri_bl",
-      "win_1f_tri_tl"
-    ],
-    [
-      "win_1f_r_tl",
-      "win_1f_r_tr"
-    ],
-    [
-      "win_1f_r_tr",
-      "win_1f_r_br"
-    ],
-    [
-      "win_1f_r_br",
-      "win_1f_r_bl"
-    ],
-    [
-      "win_1f_r_bl",
-      "win_1f_r_tl"
-    ],
-    [
-      "door_c_tl",
-      "door_c_tr"
-    ],
-    [
-      "door_c_tr",
-      "door_c_br"
-    ],
-    [
-      "door_c_br",
-      "door_c_bl"
-    ],
-    [
-      "door_c_bl",
-      "door_c_tl"
-    ],
-    [
-      "door_r_tl",
-      "door_r_tr"
-    ],
-    [
-      "door_r_tr",
-      "door_r_br"
-    ],
-    [
-      "door_r_br",
-      "door_r_bl"
-    ],
-    [
-      "door_r_bl",
-      "door_r_tl"
-    ],
-    [
-      "shut_2f_l_left_tl",
-      "shut_2f_l_left_tr"
-    ],
-    [
-      "shut_2f_l_left_tr",
-      "shut_2f_l_left_br"
-    ],
-    [
-      "shut_2f_l_left_br",
-      "shut_2f_l_left_bl"
-    ],
-    [
-      "shut_2f_l_left_bl",
-      "shut_2f_l_left_tl"
-    ],
-    [
-      "shut_2f_l_right_tl",
-      "shut_2f_l_right_tr"
-    ],
-    [
-      "shut_2f_l_right_tr",
-      "shut_2f_l_right_br"
-    ],
-    [
-      "shut_2f_l_right_br",
-      "shut_2f_l_right_bl"
-    ],
-    [
-      "shut_2f_l_right_bl",
-      "shut_2f_l_right_tl"
-    ],
-    [
-      "shut_2f_r_left_tl",
-      "shut_2f_r_left_tr"
-    ],
-    [
-      "shut_2f_r_left_tr",
-      "shut_2f_r_left_br"
-    ],
-    [
-      "shut_2f_r_left_br",
-      "shut_2f_r_left_bl"
-    ],
-    [
-      "shut_2f_r_left_bl",
-      "shut_2f_r_left_tl"
-    ],
-    [
-      "shut_2f_r_right_tl",
-      "shut_2f_r_right_tr"
-    ],
-    [
-      "shut_2f_r_right_tr",
-      "shut_2f_r_right_br"
-    ],
-    [
-      "shut_2f_r_right_br",
-      "shut_2f_r_right_bl"
-    ],
-    [
-      "shut_2f_r_right_bl",
-      "shut_2f_r_right_tl"
-    ],
-    [
-      "shut_1f_tri_left_tl",
-      "shut_1f_tri_left_tr"
-    ],
-    [
-      "shut_1f_tri_left_tr",
-      "shut_1f_tri_left_br"
-    ],
-    [
-      "shut_1f_tri_left_br",
-      "shut_1f_tri_left_bl"
-    ],
-    [
-      "shut_1f_tri_left_bl",
-      "shut_1f_tri_left_tl"
-    ],
-    [
-      "shut_1f_tri_right_tl",
-      "shut_1f_tri_right_tr"
-    ],
-    [
-      "shut_1f_tri_right_tr",
-      "shut_1f_tri_right_br"
-    ],
-    [
-      "shut_1f_tri_right_br",
-      "shut_1f_tri_right_bl"
-    ],
-    [
-      "shut_1f_tri_right_bl",
-      "shut_1f_tri_right_tl"
-    ],
-    [
-      "shut_1f_r_left_tl",
-      "shut_1f_r_left_tr"
-    ],
-    [
-      "shut_1f_r_left_tr",
-      "shut_1f_r_left_br"
-    ],
-    [
-      "shut_1f_r_left_br",
-      "shut_1f_r_left_bl"
-    ],
-    [
-      "shut_1f_r_left_bl",
-      "shut_1f_r_left_tl"
-    ],
-    [
-      "shut_1f_r_right_tl",
-      "shut_1f_r_right_tr"
-    ],
-    [
-      "shut_1f_r_right_tr",
-      "shut_1f_r_right_br"
-    ],
-    [
-      "shut_1f_r_right_br",
-      "shut_1f_r_right_bl"
-    ],
-    [
-      "shut_1f_r_right_bl",
-      "shut_1f_r_right_tl"
+      "win_r_shut_r_t",
+      "win_r_shut_r_b"
     ]
   ]
 }
