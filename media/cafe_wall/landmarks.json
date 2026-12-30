@@ -1,0 +1,263 @@
+{
+  "wall_id": "cafe_wall",
+  "resolution": [
+    1920,
+    1598
+  ],
+  "points": [
+    {
+      "id": "wall_bl",
+      "label": "1F Facade Bottom-Left",
+      "group": "wall_bounds",
+      "layer": "ALL",
+      "u": 0.0,
+      "v": 1.0
+    },
+    {
+      "id": "wall_br",
+      "label": "1F Facade Bottom-Right",
+      "group": "wall_bounds",
+      "layer": "ALL",
+      "u": 1.0,
+      "v": 1.0
+    },
+    {
+      "id": "overhang_l",
+      "label": "2F Overhang Break Left",
+      "group": "wall_bounds",
+      "layer": "ALL",
+      "u": 0.0,
+      "v": 0.62778
+    },
+    {
+      "id": "overhang_r",
+      "label": "2F Overhang Break Right",
+      "group": "wall_bounds",
+      "layer": "ALL",
+      "u": 1.0,
+      "v": 0.62778
+    },
+    {
+      "id": "roof_ridge_l",
+      "label": "Roof Ridge Left",
+      "group": "roof",
+      "layer": "ALL",
+      "u": 0.03162,
+      "v": 0.0
+    },
+    {
+      "id": "roof_ridge_r",
+      "label": "Roof Ridge Right",
+      "group": "roof",
+      "layer": "ALL",
+      "u": 0.96838,
+      "v": 0.0
+    },
+    {
+      "id": "roof_eave_l",
+      "label": "Roof Eave Left",
+      "group": "roof",
+      "layer": "ALL",
+      "u": 0.0,
+      "v": 0.31006
+    },
+    {
+      "id": "roof_eave_r",
+      "label": "Roof Eave Right",
+      "group": "roof",
+      "layer": "ALL",
+      "u": 1.0,
+      "v": 0.31006
+    },
+    {
+      "id": "door_c_tl",
+      "label": "Center Door Top-Left",
+      "group": "doors",
+      "layer": "CAFE_02_DOORS_AND_SIGNAGE_RGBA.png",
+      "u": 0.43473,
+      "v": 0.70001
+    },
+    {
+      "id": "door_c_tr",
+      "label": "Center Door Top-Right",
+      "group": "doors",
+      "layer": "CAFE_02_DOORS_AND_SIGNAGE_RGBA.png",
+      "u": 0.5479,
+      "v": 0.70001
+    },
+    {
+      "id": "door_r_tl",
+      "label": "Right Door Top-Left",
+      "group": "doors",
+      "layer": "CAFE_02_DOORS_AND_SIGNAGE_RGBA.png",
+      "u": 0.82096,
+      "v": 0.70001
+    },
+    {
+      "id": "door_r_tr",
+      "label": "Right Door Top-Right",
+      "group": "doors",
+      "layer": "CAFE_02_DOORS_AND_SIGNAGE_RGBA.png",
+      "u": 0.93234,
+      "v": 0.70001
+    },
+    {
+      "id": "win_1f_tri_tl",
+      "label": "1F Triple Window Top-Left",
+      "group": "windows",
+      "layer": "CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
+      "u": 0.14192,
+      "v": 0.70001
+    },
+    {
+      "id": "win_1f_tri_tr",
+      "label": "1F Triple Window Top-Right",
+      "group": "windows",
+      "layer": "CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
+      "u": 0.32515,
+      "v": 0.70001
+    },
+    {
+      "id": "win_1f_tri_bl",
+      "label": "1F Triple Window Bottom-Left",
+      "group": "windows",
+      "layer": "CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
+      "u": 0.14192,
+      "v": 0.91585
+    },
+    {
+      "id": "win_1f_r_tl",
+      "label": "1F Right Window Top-Left",
+      "group": "windows",
+      "layer": "CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
+      "u": 0.64132,
+      "v": 0.70001
+    },
+    {
+      "id": "win_2f_l_tl",
+      "label": "2F Left Window Top-Left",
+      "group": "windows",
+      "layer": "CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
+      "u": 0.22814,
+      "v": 0.34172
+    },
+    {
+      "id": "win_2f_l_bl",
+      "label": "2F Left Window Bottom-Left",
+      "group": "windows",
+      "layer": "CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
+      "u": 0.22814,
+      "v": 0.57051
+    },
+    {
+      "id": "win_2f_r_tr",
+      "label": "2F Right Window Top-Right",
+      "group": "windows",
+      "layer": "CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
+      "u": 0.77246,
+      "v": 0.34172
+    },
+    {
+      "id": "win_2f_r_br",
+      "label": "2F Right Window Bottom-Right",
+      "group": "windows",
+      "layer": "CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
+      "u": 0.77246,
+      "v": 0.57051
+    },
+    {
+      "id": "awning_bot_l",
+      "label": "Awning Valance Bottom-Left",
+      "group": "signs",
+      "layer": "CAFE_01_AWNING_AND_FLORALS_RGBA.png",
+      "u": 0.0,
+      "v": 0.72159
+    },
+    {
+      "id": "awning_bot_r",
+      "label": "Awning Valance Bottom-Right",
+      "group": "signs",
+      "layer": "CAFE_01_AWNING_AND_FLORALS_RGBA.png",
+      "u": 1.0,
+      "v": 0.72159
+    }
+  ],
+  "guidelines": [
+    [
+      "roof_ridge_l",
+      "roof_ridge_r"
+    ],
+    [
+      "roof_ridge_l",
+      "roof_eave_l"
+    ],
+    [
+      "roof_ridge_r",
+      "roof_eave_r"
+    ],
+    [
+      "roof_eave_l",
+      "roof_eave_r"
+    ],
+    [
+      "roof_eave_l",
+      "overhang_l"
+    ],
+    [
+      "overhang_l",
+      "wall_bl"
+    ],
+    [
+      "roof_eave_r",
+      "overhang_r"
+    ],
+    [
+      "overhang_r",
+      "wall_br"
+    ],
+    [
+      "wall_bl",
+      "wall_br"
+    ],
+    [
+      "overhang_l",
+      "overhang_r"
+    ],
+    [
+      "awning_bot_l",
+      "awning_bot_r"
+    ],
+    [
+      "win_2f_l_tl",
+      "win_2f_r_tr"
+    ],
+    [
+      "win_2f_l_bl",
+      "win_2f_r_br"
+    ],
+    [
+      "win_2f_l_tl",
+      "win_2f_l_bl"
+    ],
+    [
+      "win_2f_r_tr",
+      "win_2f_r_br"
+    ],
+    [
+      "win_1f_tri_tl",
+      "win_1f_tri_tr"
+    ],
+    [
+      "win_1f_tri_tl",
+      "win_1f_tri_bl"
+    ],
+    [
+      "door_c_tl",
+      "door_c_tr"
+    ],
+    [
+      "door_r_tl",
+      "door_r_tr"
+    ]
+  ]
+}

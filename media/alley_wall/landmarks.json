@@ -1,0 +1,263 @@
+{
+  "wall_id": "alley_wall",
+  "resolution": [
+    1534,
+    1920
+  ],
+  "points": [
+    {
+      "id": "wall_tl",
+      "label": "Facade Top-Left",
+      "group": "wall_bounds",
+      "layer": "ALL",
+      "u": 0.0,
+      "v": 0.0
+    },
+    {
+      "id": "wall_tr",
+      "label": "Facade Top-Right",
+      "group": "wall_bounds",
+      "layer": "ALL",
+      "u": 1.0,
+      "v": 0.0
+    },
+    {
+      "id": "wall_bl",
+      "label": "Facade Bottom-Left",
+      "group": "wall_bounds",
+      "layer": "ALL",
+      "u": 0.0,
+      "v": 1.0
+    },
+    {
+      "id": "wall_br",
+      "label": "Facade Bottom-Right",
+      "group": "wall_bounds",
+      "layer": "ALL",
+      "u": 1.0,
+      "v": 1.0
+    },
+    {
+      "id": "roof_lip_l",
+      "label": "Mansard Soffit Lip Left",
+      "group": "roof",
+      "layer": "ALL",
+      "u": 0.0,
+      "v": 0.02171
+    },
+    {
+      "id": "roof_lip_r",
+      "label": "Mansard Soffit Lip Right",
+      "group": "roof",
+      "layer": "ALL",
+      "u": 1.0,
+      "v": 0.02171
+    },
+    {
+      "id": "cornice_tl",
+      "label": "Portico Cornice Top-Left",
+      "group": "doors",
+      "layer": "ALLEY_01_STAGE_DOOR_PORTICO_AND_EXIT_RGBA.png",
+      "u": 0.13734,
+      "v": 0.5007
+    },
+    {
+      "id": "cornice_tr",
+      "label": "Portico Cornice Top-Right",
+      "group": "doors",
+      "layer": "ALLEY_01_STAGE_DOOR_PORTICO_AND_EXIT_RGBA.png",
+      "u": 0.83624,
+      "v": 0.5007
+    },
+    {
+      "id": "door_tl",
+      "label": "Double Door Opening Top-Left",
+      "group": "doors",
+      "layer": "ALLEY_01_STAGE_DOOR_PORTICO_AND_EXIT_RGBA.png",
+      "u": 0.24301,
+      "v": 0.57487
+    },
+    {
+      "id": "door_tr",
+      "label": "Double Door Opening Top-Right",
+      "group": "doors",
+      "layer": "ALLEY_01_STAGE_DOOR_PORTICO_AND_EXIT_RGBA.png",
+      "u": 0.73058,
+      "v": 0.57487
+    },
+    {
+      "id": "door_bl",
+      "label": "Double Door Threshold Bottom-Left",
+      "group": "doors",
+      "layer": "ALLEY_01_STAGE_DOOR_PORTICO_AND_EXIT_RGBA.png",
+      "u": 0.24301,
+      "v": 1.0
+    },
+    {
+      "id": "door_br",
+      "label": "Double Door Threshold Bottom-Right",
+      "group": "doors",
+      "layer": "ALLEY_01_STAGE_DOOR_PORTICO_AND_EXIT_RGBA.png",
+      "u": 0.73058,
+      "v": 1.0
+    },
+    {
+      "id": "win_tl",
+      "label": "Upper Window Top-Left",
+      "group": "windows",
+      "layer": "ALLEY_00_BASE_STUCCO_AND_DRESSING_WIN_RGBA.png",
+      "u": 0.38867,
+      "v": 0.09246
+    },
+    {
+      "id": "win_tr",
+      "label": "Upper Window Top-Right",
+      "group": "windows",
+      "layer": "ALLEY_00_BASE_STUCCO_AND_DRESSING_WIN_RGBA.png",
+      "u": 0.59246,
+      "v": 0.09246
+    },
+    {
+      "id": "win_bl",
+      "label": "Upper Window Bottom-Left",
+      "group": "windows",
+      "layer": "ALLEY_00_BASE_STUCCO_AND_DRESSING_WIN_RGBA.png",
+      "u": 0.38867,
+      "v": 0.35779
+    },
+    {
+      "id": "win_br",
+      "label": "Upper Window Bottom-Right",
+      "group": "windows",
+      "layer": "ALLEY_00_BASE_STUCCO_AND_DRESSING_WIN_RGBA.png",
+      "u": 0.59246,
+      "v": 0.35779
+    },
+    {
+      "id": "exit_tl",
+      "label": "EXIT Sign Housing Top-Left",
+      "group": "signs",
+      "layer": "ALLEY_01_STAGE_DOOR_PORTICO_AND_EXIT_RGBA.png",
+      "u": 0.44226,
+      "v": 0.42352
+    },
+    {
+      "id": "exit_tr",
+      "label": "EXIT Sign Housing Top-Right",
+      "group": "signs",
+      "layer": "ALLEY_01_STAGE_DOOR_PORTICO_AND_EXIT_RGBA.png",
+      "u": 0.53132,
+      "v": 0.42352
+    },
+    {
+      "id": "vent_tl",
+      "label": "Right Vent Frame Top-Left",
+      "group": "signs",
+      "layer": "ALLEY_02_VENT_GRILLE_AND_POSTERS_RGBA.png",
+      "u": 0.72982,
+      "v": 0.19497
+    },
+    {
+      "id": "vent_tr",
+      "label": "Right Vent Frame Top-Right",
+      "group": "signs",
+      "layer": "ALLEY_02_VENT_GRILLE_AND_POSTERS_RGBA.png",
+      "u": 0.97587,
+      "v": 0.19497
+    },
+    {
+      "id": "vent_bl",
+      "label": "Right Vent Frame Bottom-Left",
+      "group": "signs",
+      "layer": "ALLEY_02_VENT_GRILLE_AND_POSTERS_RGBA.png",
+      "u": 0.72982,
+      "v": 0.38492
+    },
+    {
+      "id": "vent_br",
+      "label": "Right Vent Frame Bottom-Right",
+      "group": "signs",
+      "layer": "ALLEY_02_VENT_GRILLE_AND_POSTERS_RGBA.png",
+      "u": 0.97587,
+      "v": 0.38492
+    }
+  ],
+  "guidelines": [
+    [
+      "wall_tl",
+      "wall_tr"
+    ],
+    [
+      "wall_tr",
+      "wall_br"
+    ],
+    [
+      "wall_br",
+      "wall_bl"
+    ],
+    [
+      "wall_bl",
+      "wall_tl"
+    ],
+    [
+      "roof_lip_l",
+      "roof_lip_r"
+    ],
+    [
+      "cornice_tl",
+      "cornice_tr"
+    ],
+    [
+      "door_tl",
+      "door_tr"
+    ],
+    [
+      "door_tl",
+      "door_bl"
+    ],
+    [
+      "door_tr",
+      "door_br"
+    ],
+    [
+      "door_bl",
+      "door_br"
+    ],
+    [
+      "win_tl",
+      "win_tr"
+    ],
+    [
+      "win_tr",
+      "win_br"
+    ],
+    [
+      "win_br",
+      "win_bl"
+    ],
+    [
+      "win_bl",
+      "win_tl"
+    ],
+    [
+      "exit_tl",
+      "exit_tr"
+    ],
+    [
+      "vent_tl",
+      "vent_tr"
+    ],
+    [
+      "vent_tr",
+      "vent_br"
+    ],
+    [
+      "vent_br",
+      "vent_bl"
+    ],
+    [
+      "vent_bl",
+      "vent_tl"
+    ]
+  ]
+}

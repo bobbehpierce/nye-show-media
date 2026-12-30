@@ -41,6 +41,7 @@ foreach ($w in $Walls) {
 }
 
 $AllowedExt = @(".mp4", ".webm", ".mov", ".m4v", ".ogv", ".png", ".webp", ".jpg", ".jpeg", ".gif", ".avif")
+$AllowedExactNames = @("landmarks.json")
 $FileEntries = @()
 
 $AllFiles = Get-ChildItem -Path $MediaRoot -Recurse -File | Sort-Object FullName
@@ -49,7 +50,7 @@ foreach ($f in $AllFiles) {
     continue
   }
   $ext = $f.Extension.ToLowerInvariant()
-  if ($AllowedExt -notcontains $ext) {
+  if (($AllowedExt -notcontains $ext) -and ($AllowedExactNames -notcontains $f.Name.ToLowerInvariant())) {
     continue
   }
 

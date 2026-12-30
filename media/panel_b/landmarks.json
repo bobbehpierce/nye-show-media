@@ -1,0 +1,247 @@
+{
+  "wall_id": "panel_b",
+  "resolution": [
+    1856,
+    1920
+  ],
+  "points": [
+    {
+      "id": "wall_tl",
+      "label": "Upper Wall Top-Left (27'1\")",
+      "group": "wall_bounds",
+      "layer": "ALL",
+      "u": 0.0,
+      "v": 0.0
+    },
+    {
+      "id": "wall_tr",
+      "label": "Upper Wall Top-Right (27'1\")",
+      "group": "wall_bounds",
+      "layer": "ALL",
+      "u": 1.0,
+      "v": 0.0
+    },
+    {
+      "id": "wall_bl",
+      "label": "Stone Base Bottom-Left",
+      "group": "wall_bounds",
+      "layer": "ALL",
+      "u": 0.0,
+      "v": 1.0
+    },
+    {
+      "id": "wall_br",
+      "label": "Stone Base Bottom-Right",
+      "group": "wall_bounds",
+      "layer": "ALL",
+      "u": 1.0,
+      "v": 1.0
+    },
+    {
+      "id": "roof_break_l",
+      "label": "Roof Break Left (15'6\")",
+      "group": "roof",
+      "layer": "ALL",
+      "u": 0.0,
+      "v": 0.42769
+    },
+    {
+      "id": "roof_break_r",
+      "label": "Roof Break Right (15'6\")",
+      "group": "roof",
+      "layer": "ALL",
+      "u": 1.0,
+      "v": 0.42769
+    },
+    {
+      "id": "stone_eave_l",
+      "label": "Stone Eave Left (9'4\")",
+      "group": "roof",
+      "layer": "ALL",
+      "u": 0.0,
+      "v": 0.65538
+    },
+    {
+      "id": "stone_eave_r",
+      "label": "Stone Eave Right (9'4\")",
+      "group": "roof",
+      "layer": "ALL",
+      "u": 1.0,
+      "v": 0.65538
+    },
+    {
+      "id": "marquee_zone_tl",
+      "label": "Marquee Zone Top-Left (Inside Pilaster L)",
+      "group": "signs",
+      "layer": "ALL",
+      "u": 0.04642,
+      "v": 0.0
+    },
+    {
+      "id": "marquee_zone_tr",
+      "label": "Marquee Zone Top-Right (Inside Pilaster R)",
+      "group": "signs",
+      "layer": "ALL",
+      "u": 0.95358,
+      "v": 0.0
+    },
+    {
+      "id": "marquee_zone_bl",
+      "label": "Marquee Zone Bottom-Left (Inside Pilaster L)",
+      "group": "signs",
+      "layer": "ALL",
+      "u": 0.04642,
+      "v": 0.42769
+    },
+    {
+      "id": "marquee_zone_br",
+      "label": "Marquee Zone Bottom-Right (Inside Pilaster R)",
+      "group": "signs",
+      "layer": "ALL",
+      "u": 0.95358,
+      "v": 0.42769
+    },
+    {
+      "id": "hvac_tl",
+      "label": "HVAC Grille Top-Left",
+      "group": "signs",
+      "layer": "ALL",
+      "u": 0.34499,
+      "v": 0.34831
+    },
+    {
+      "id": "hvac_tr",
+      "label": "HVAC Grille Top-Right",
+      "group": "signs",
+      "layer": "ALL",
+      "u": 0.65056,
+      "v": 0.34831
+    },
+    {
+      "id": "door_fo7_tl",
+      "label": "FO #7 Door Top-Left",
+      "group": "doors",
+      "layer": "ALL",
+      "u": 0.14382,
+      "v": 0.72308
+    },
+    {
+      "id": "door_fo7_tr",
+      "label": "FO #7 Door Top-Right",
+      "group": "doors",
+      "layer": "ALL",
+      "u": 0.373,
+      "v": 0.72308
+    },
+    {
+      "id": "door_fo7_bl",
+      "label": "FO #7 Door Bottom-Left",
+      "group": "doors",
+      "layer": "ALL",
+      "u": 0.14382,
+      "v": 1.0
+    },
+    {
+      "id": "door_fo7_br",
+      "label": "FO #7 Door Bottom-Right",
+      "group": "doors",
+      "layer": "ALL",
+      "u": 0.373,
+      "v": 1.0
+    },
+    {
+      "id": "win_1_tl",
+      "label": "Lower Window 1 Top-Left",
+      "group": "windows",
+      "layer": "ALL",
+      "u": 0.51432,
+      "v": 0.73046
+    },
+    {
+      "id": "win_1_br",
+      "label": "Lower Window 1 Bottom-Right",
+      "group": "windows",
+      "layer": "ALL",
+      "u": 0.62891,
+      "v": 0.90769
+    },
+    {
+      "id": "win_2_tl",
+      "label": "Lower Window 2 Top-Left",
+      "group": "windows",
+      "layer": "ALL",
+      "u": 0.75114,
+      "v": 0.73046
+    },
+    {
+      "id": "win_2_br",
+      "label": "Lower Window 2 Bottom-Right",
+      "group": "windows",
+      "layer": "ALL",
+      "u": 0.86573,
+      "v": 0.90769
+    }
+  ],
+  "guidelines": [
+    [
+      "wall_tl",
+      "wall_tr"
+    ],
+    [
+      "wall_tr",
+      "wall_br"
+    ],
+    [
+      "wall_br",
+      "wall_bl"
+    ],
+    [
+      "wall_bl",
+      "wall_tl"
+    ],
+    [
+      "roof_break_l",
+      "roof_break_r"
+    ],
+    [
+      "stone_eave_l",
+      "stone_eave_r"
+    ],
+    [
+      "marquee_zone_tl",
+      "marquee_zone_tr"
+    ],
+    [
+      "marquee_zone_tr",
+      "marquee_zone_br"
+    ],
+    [
+      "marquee_zone_br",
+      "marquee_zone_bl"
+    ],
+    [
+      "marquee_zone_bl",
+      "marquee_zone_tl"
+    ],
+    [
+      "hvac_tl",
+      "hvac_tr"
+    ],
+    [
+      "door_fo7_tl",
+      "door_fo7_tr"
+    ],
+    [
+      "door_fo7_tr",
+      "door_fo7_br"
+    ],
+    [
+      "door_fo7_br",
+      "door_fo7_bl"
+    ],
+    [
+      "door_fo7_bl",
+      "door_fo7_tl"
+    ]
+  ]
+}
