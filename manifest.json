@@ -1,9 +1,37 @@
 {
-    "version":  "2026-12-30T00:24:07Z",
-    "generatedAtMs":  1798590247266,
+    "version":  "2026-12-30T00:42:25Z",
+    "generatedAtMs":  1798591345399,
     "baseUrl":  "https://raw.githubusercontent.com/bobbehpierce/nye-show-media/main/media",
-    "fileCount":  13,
+    "fileCount":  18,
     "files":  [
+                  {
+                      "path":  "alley_wall/layers/ALLEY_00_BASE_STUCCO_AND_DRESSING_WIN_RGBA.png",
+                      "repoPath":  "media/alley_wall/layers/ALLEY_00_BASE_STUCCO_AND_DRESSING_WIN_RGBA.png",
+                      "sha256":  "4e1ecb6372e7aea2e96062e223a9b87e522e7b58ebba0e0c16fcdb08aa93f41d",
+                      "size":  4189372,
+                      "updatedAt":  "2026-12-30T00:33:37Z"
+                  },
+                  {
+                      "path":  "alley_wall/layers/ALLEY_01_STAGE_DOOR_PORTICO_AND_EXIT_RGBA.png",
+                      "repoPath":  "media/alley_wall/layers/ALLEY_01_STAGE_DOOR_PORTICO_AND_EXIT_RGBA.png",
+                      "sha256":  "0a8e4d9bec04b1bc7db023b84f1f8b40352967355a48936fab53ca204dc05f6d",
+                      "size":  2966735,
+                      "updatedAt":  "2026-12-30T00:33:38Z"
+                  },
+                  {
+                      "path":  "alley_wall/layers/ALLEY_02_VENT_GRILLE_AND_POSTERS_RGBA.png",
+                      "repoPath":  "media/alley_wall/layers/ALLEY_02_VENT_GRILLE_AND_POSTERS_RGBA.png",
+                      "sha256":  "f99cca2c8941e92a6485fcf5466e12ddc5929363673d7f741f4443445cb33a8b",
+                      "size":  2791492,
+                      "updatedAt":  "2026-12-30T00:33:39Z"
+                  },
+                  {
+                      "path":  "alley_wall/layers/ALLEY_03_GAS_SCONCES_AND_WINDOW_FX_BLACK.mp4",
+                      "repoPath":  "media/alley_wall/layers/ALLEY_03_GAS_SCONCES_AND_WINDOW_FX_BLACK.mp4",
+                      "sha256":  "eba67a990c0962fe73a481bce29f26aca059ec763306fc75efa77db9f8410649",
+                      "size":  1046973,
+                      "updatedAt":  "2026-12-30T00:34:27Z"
+                  },
                   {
                       "path":  "cafe_wall/layers/CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
                       "repoPath":  "media/cafe_wall/layers/CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
@@ -31,6 +59,13 @@
                       "sha256":  "0e5086df87e089805c25c87dadfae0f80615e5445db1934a6afa9fd9d37486ba",
                       "size":  1028259,
                       "updatedAt":  "2026-12-30T00:23:07Z"
+                  },
+                  {
+                      "path":  "panel_b/layers/PANEL_00_BASE_WALL_AND_SKY.mp4",
+                      "repoPath":  "media/panel_b/layers/PANEL_00_BASE_WALL_AND_SKY.mp4",
+                      "sha256":  "2c39a34174010a3151f3de4fb9304842b3840ae00fcac7999ed88e25b933d353",
+                      "size":  34479043,
+                      "updatedAt":  "2026-12-30T00:41:50Z"
                   },
                   {
                       "path":  "panel_b/layers/PANEL_00_BASE_WALL_AND_SKY_RGBA.png",
