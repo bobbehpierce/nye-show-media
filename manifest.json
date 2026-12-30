@@ -1,8 +1,8 @@
 {
-    "version":  "2026-12-30T19:59:27Z",
-    "generatedAtMs":  1798660767455,
+    "version":  "2026-12-30T20:14:54Z",
+    "generatedAtMs":  1798661694524,
     "baseUrl":  "https://raw.githubusercontent.com/bobbehpierce/nye-show-media/main/media",
-    "fileCount":  21,
+    "fileCount":  18,
     "files":  [
                   {
                       "path":  "alley_wall/landmarks.json",
@@ -47,32 +47,11 @@
                       "updatedAt":  "2026-12-30T19:59:01Z"
                   },
                   {
-                      "path":  "cafe_wall/layers/CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
-                      "repoPath":  "media/cafe_wall/layers/CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
-                      "sha256":  "23c68f69df258b9176ec3f9e7cdb9e8517e276ca20286acadd174abb8adb1471",
-                      "size":  5238639,
-                      "updatedAt":  "2026-12-30T01:15:41Z"
-                  },
-                  {
-                      "path":  "cafe_wall/layers/CAFE_01_AWNING_AND_FLORALS_RGBA.png",
-                      "repoPath":  "media/cafe_wall/layers/CAFE_01_AWNING_AND_FLORALS_RGBA.png",
-                      "sha256":  "58c2e8044c7ded09c6c8cf390f139527537d1b6f0f12e2c97c074a85cf9b6f30",
-                      "size":  2327966,
-                      "updatedAt":  "2026-12-30T01:15:41Z"
-                  },
-                  {
-                      "path":  "cafe_wall/layers/CAFE_02_DOORS_AND_SIGNAGE_RGBA.png",
-                      "repoPath":  "media/cafe_wall/layers/CAFE_02_DOORS_AND_SIGNAGE_RGBA.png",
-                      "sha256":  "0b1593e0767100e35f54f6d067ec4ec53b8fd39c944821cc671647857895bf03",
-                      "size":  1841405,
-                      "updatedAt":  "2026-12-30T01:15:42Z"
-                  },
-                  {
-                      "path":  "cafe_wall/layers/CAFE_03_WARM_LANTERNS_FX_BLACK.mp4",
-                      "repoPath":  "media/cafe_wall/layers/CAFE_03_WARM_LANTERNS_FX_BLACK.mp4",
-                      "sha256":  "0e5086df87e089805c25c87dadfae0f80615e5445db1934a6afa9fd9d37486ba",
-                      "size":  1028259,
-                      "updatedAt":  "2026-12-30T00:23:07Z"
+                      "path":  "cafe_wall/layers/CAFE_00_BASE_FACADE_AND_ROOF.mp4",
+                      "repoPath":  "media/cafe_wall/layers/CAFE_00_BASE_FACADE_AND_ROOF.mp4",
+                      "sha256":  "b5df523df6dd35b2a7d07514caec88d2b7de86900ae0f68f23821fba45e18391",
+                      "size":  16053119,
+                      "updatedAt":  "2026-12-30T20:14:37Z"
                   },
                   {
                       "path":  "panel_b/landmarks.json",
