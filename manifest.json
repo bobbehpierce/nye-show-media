@@ -1,9 +1,99 @@
 {
-    "version":  "2026-12-29T23:40:28Z",
-    "generatedAtMs":  1798587628196,
+    "version":  "2026-12-30T00:24:07Z",
+    "generatedAtMs":  1798590247266,
     "baseUrl":  "https://raw.githubusercontent.com/bobbehpierce/nye-show-media/main/media",
-    "fileCount":  0,
+    "fileCount":  13,
     "files":  [
-
+                  {
+                      "path":  "cafe_wall/layers/CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
+                      "repoPath":  "media/cafe_wall/layers/CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
+                      "sha256":  "af84b8714fd9f779e9f5e2d7542164bb9dbd2dd1fd88399f4a94a4f36c8970c2",
+                      "size":  5066637,
+                      "updatedAt":  "2026-12-30T00:21:45Z"
+                  },
+                  {
+                      "path":  "cafe_wall/layers/CAFE_01_AWNING_AND_FLORALS_RGBA.png",
+                      "repoPath":  "media/cafe_wall/layers/CAFE_01_AWNING_AND_FLORALS_RGBA.png",
+                      "sha256":  "386fd7a3b805d4e8aa49e278c30bdd3678c3f3566e4c476f43e799a688e7d82e",
+                      "size":  2889022,
+                      "updatedAt":  "2026-12-30T00:21:47Z"
+                  },
+                  {
+                      "path":  "cafe_wall/layers/CAFE_02_DOORS_AND_SIGNAGE_RGBA.png",
+                      "repoPath":  "media/cafe_wall/layers/CAFE_02_DOORS_AND_SIGNAGE_RGBA.png",
+                      "sha256":  "e4b702941fe425d07e62bbca92bbb930a406a153442e8212eea27a2411fc2325",
+                      "size":  2287882,
+                      "updatedAt":  "2026-12-30T00:21:47Z"
+                  },
+                  {
+                      "path":  "cafe_wall/layers/CAFE_03_WARM_LANTERNS_FX_BLACK.mp4",
+                      "repoPath":  "media/cafe_wall/layers/CAFE_03_WARM_LANTERNS_FX_BLACK.mp4",
+                      "sha256":  "0e5086df87e089805c25c87dadfae0f80615e5445db1934a6afa9fd9d37486ba",
+                      "size":  1028259,
+                      "updatedAt":  "2026-12-30T00:23:07Z"
+                  },
+                  {
+                      "path":  "panel_b/layers/PANEL_00_BASE_WALL_AND_SKY_RGBA.png",
+                      "repoPath":  "media/panel_b/layers/PANEL_00_BASE_WALL_AND_SKY_RGBA.png",
+                      "sha256":  "621f2a1e8ca2b3887551319cf2e89891db9262b1c433f236757a18d299d38a37",
+                      "size":  3621577,
+                      "updatedAt":  "2026-12-29T21:26:51Z"
+                  },
+                  {
+                      "path":  "panel_b/layers/PANEL_01_ENTRANCE_PORTICO_RGBA.png",
+                      "repoPath":  "media/panel_b/layers/PANEL_01_ENTRANCE_PORTICO_RGBA.png",
+                      "sha256":  "f4390058b3ae4c1362c1ea325604b0bb21c5915918a61dbce2fcf90a4a416525",
+                      "size":  874059,
+                      "updatedAt":  "2026-12-29T21:26:53Z"
+                  },
+                  {
+                      "path":  "panel_b/layers/PANEL_02_WALL_POSTERS_RGBA.png",
+                      "repoPath":  "media/panel_b/layers/PANEL_02_WALL_POSTERS_RGBA.png",
+                      "sha256":  "694b626a3bbf98790fd13548e6a6fa4e444262190eb02c0b3a19ec3b855ddae2",
+                      "size":  186918,
+                      "updatedAt":  "2026-12-29T21:28:33Z"
+                  },
+                  {
+                      "path":  "panel_b/layers/PANEL_02A_POSTER_LeftWing_RGBA.png",
+                      "repoPath":  "media/panel_b/layers/PANEL_02A_POSTER_LeftWing_RGBA.png",
+                      "sha256":  "9b399b391f755341894e259d2442dadfc010886619928d3c6da689626d1e341e",
+                      "size":  89247,
+                      "updatedAt":  "2026-12-29T21:43:32Z"
+                  },
+                  {
+                      "path":  "panel_b/layers/PANEL_02B_POSTER_PromLeft_RGBA.png",
+                      "repoPath":  "media/panel_b/layers/PANEL_02B_POSTER_PromLeft_RGBA.png",
+                      "sha256":  "85d6603e0c6652e273324a75a0b73367b4eef44012de06da8d3c63ec9ed6e6df",
+                      "size":  78506,
+                      "updatedAt":  "2026-12-29T21:43:32Z"
+                  },
+                  {
+                      "path":  "panel_b/layers/PANEL_02C_POSTER_CenterLarge_RGBA.png",
+                      "repoPath":  "media/panel_b/layers/PANEL_02C_POSTER_CenterLarge_RGBA.png",
+                      "sha256":  "30a3f2405bb4bad63526d33f94b9fe936371fb79d6b4f39b2206d256bcb14439",
+                      "size":  126435,
+                      "updatedAt":  "2026-12-29T21:43:33Z"
+                  },
+                  {
+                      "path":  "panel_b/layers/PANEL_02D_POSTER_PromRight_RGBA.png",
+                      "repoPath":  "media/panel_b/layers/PANEL_02D_POSTER_PromRight_RGBA.png",
+                      "sha256":  "a6042703c71e152234e48fbc1bfeeb8d7717151410423ef8baec195c22032a8d",
+                      "size":  90045,
+                      "updatedAt":  "2026-12-29T21:43:33Z"
+                  },
+                  {
+                      "path":  "panel_b/layers/PANEL_03_LEANING_AFRAME_RGBA.png",
+                      "repoPath":  "media/panel_b/layers/PANEL_03_LEANING_AFRAME_RGBA.png",
+                      "sha256":  "98033f4eaad102c25273521088cfaac272f8f29f287110e642d9fe2cd275fd90",
+                      "size":  96350,
+                      "updatedAt":  "2026-12-29T21:26:55Z"
+                  },
+                  {
+                      "path":  "panel_b/layers/PANEL_04_REAL_LAMP_OVERLAY_RGBA.png",
+                      "repoPath":  "media/panel_b/layers/PANEL_04_REAL_LAMP_OVERLAY_RGBA.png",
+                      "sha256":  "dade88dc4dda3722840672fff01fcae81dffe052e205aa9c6ff518401d231529",
+                      "size":  108949,
+                      "updatedAt":  "2026-12-29T21:13:42Z"
+                  }
               ]
 }
