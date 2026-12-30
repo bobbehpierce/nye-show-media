@@ -1,8 +1,8 @@
 {
-    "version":  "2026-12-30T00:42:25Z",
-    "generatedAtMs":  1798591345399,
+    "version":  "2026-12-30T01:14:57Z",
+    "generatedAtMs":  1798593297558,
     "baseUrl":  "https://raw.githubusercontent.com/bobbehpierce/nye-show-media/main/media",
-    "fileCount":  18,
+    "fileCount":  17,
     "files":  [
                   {
                       "path":  "alley_wall/layers/ALLEY_00_BASE_STUCCO_AND_DRESSING_WIN_RGBA.png",
@@ -35,30 +35,23 @@
                   {
                       "path":  "cafe_wall/layers/CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
                       "repoPath":  "media/cafe_wall/layers/CAFE_00_BASE_FACADE_AND_ROOF_RGBA.png",
-                      "sha256":  "af84b8714fd9f779e9f5e2d7542164bb9dbd2dd1fd88399f4a94a4f36c8970c2",
-                      "size":  5066637,
-                      "updatedAt":  "2026-12-30T00:21:45Z"
+                      "sha256":  "76580de31ac4cbd921fb7b2380fa8c0e0d1cffb7624cbb034dc76ab5929d229f",
+                      "size":  2950498,
+                      "updatedAt":  "2026-12-30T01:14:24Z"
                   },
                   {
                       "path":  "cafe_wall/layers/CAFE_01_AWNING_AND_FLORALS_RGBA.png",
                       "repoPath":  "media/cafe_wall/layers/CAFE_01_AWNING_AND_FLORALS_RGBA.png",
-                      "sha256":  "386fd7a3b805d4e8aa49e278c30bdd3678c3f3566e4c476f43e799a688e7d82e",
-                      "size":  2889022,
-                      "updatedAt":  "2026-12-30T00:21:47Z"
+                      "sha256":  "af10a8ef3e645ae9e5fbae05969a8267f19c7159e3fd0b7ed77b0374308d6db0",
+                      "size":  1791323,
+                      "updatedAt":  "2026-12-30T01:14:25Z"
                   },
                   {
                       "path":  "cafe_wall/layers/CAFE_02_DOORS_AND_SIGNAGE_RGBA.png",
                       "repoPath":  "media/cafe_wall/layers/CAFE_02_DOORS_AND_SIGNAGE_RGBA.png",
-                      "sha256":  "e4b702941fe425d07e62bbca92bbb930a406a153442e8212eea27a2411fc2325",
-                      "size":  2287882,
-                      "updatedAt":  "2026-12-30T00:21:47Z"
-                  },
-                  {
-                      "path":  "cafe_wall/layers/CAFE_03_WARM_LANTERNS_FX_BLACK.mp4",
-                      "repoPath":  "media/cafe_wall/layers/CAFE_03_WARM_LANTERNS_FX_BLACK.mp4",
-                      "sha256":  "0e5086df87e089805c25c87dadfae0f80615e5445db1934a6afa9fd9d37486ba",
-                      "size":  1028259,
-                      "updatedAt":  "2026-12-30T00:23:07Z"
+                      "sha256":  "7c27e117c822e2f49bc28050b7f2338b14fc23827323f5b2098d1cf7319487d5",
+                      "size":  1662717,
+                      "updatedAt":  "2026-12-30T01:14:26Z"
                   },
                   {
                       "path":  "panel_b/layers/PANEL_00_BASE_WALL_AND_SKY.mp4",
