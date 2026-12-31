@@ -1,9 +1,16 @@
-﻿{
-    "version":  "2026-12-31T18:40:20Z",
-    "generatedAtMs":  1798742420574,
+{
+    "version":  "2026-12-31T20:34:18Z",
+    "generatedAtMs":  1798749258272,
     "baseUrl":  "https://raw.githubusercontent.com/bobbehpierce/nye-show-media/main/media",
-    "fileCount":  7,
+    "fileCount":  10,
     "files":  [
+                  {
+                      "path":  "alley_wall/alternates/ALT_01-KissMeInParis_Noir.mp4",
+                      "repoPath":  "media/alley_wall/alternates/ALT_01-KissMeInParis_Noir.mp4",
+                      "sha256":  "c0a833379d8f57f3414228abe7fee074b409da67d672dc6d7d2133d499c10272",
+                      "size":  11821045,
+                      "updatedAt":  "2026-12-31T20:33:58Z"
+                  },
                   {
                       "path":  "alley_wall/landmarks.json",
                       "repoPath":  "media/alley_wall/landmarks.json",
@@ -16,7 +23,14 @@
                       "repoPath":  "media/alley_wall/layers/ALLEY_00_BASE_HERO_LOOP.mp4",
                       "sha256":  "1be030e396c871159d55eea1125f5d79be756542a766d7babf973e20fa04a2f6",
                       "size":  48898122,
-                      "updatedAt":  "2026-12-31T18:40:20Z"
+                      "updatedAt":  "2026-12-31T18:40:00Z"
+                  },
+                  {
+                      "path":  "cafe_wall/alternates/ALT_01-KissMeInParis_Noir.mp4",
+                      "repoPath":  "media/cafe_wall/alternates/ALT_01-KissMeInParis_Noir.mp4",
+                      "sha256":  "c0a833379d8f57f3414228abe7fee074b409da67d672dc6d7d2133d499c10272",
+                      "size":  11821045,
+                      "updatedAt":  "2026-12-31T20:33:58Z"
                   },
                   {
                       "path":  "cafe_wall/landmarks.json",
@@ -30,7 +44,14 @@
                       "repoPath":  "media/cafe_wall/layers/CAFE_00_BASE_FACADE_AND_ROOF.mp4",
                       "sha256":  "b2b984f8d03424917aa8cad6316d40b55c7ba714afab3c0b47db5827de45f2a8",
                       "size":  24202933,
-                      "updatedAt":  "2026-12-30T20:14:37Z"
+                      "updatedAt":  "2026-12-31T16:45:36Z"
+                  },
+                  {
+                      "path":  "panel_b/alternates/ALT_01-KissMeInParis_Noir.mp4",
+                      "repoPath":  "media/panel_b/alternates/ALT_01-KissMeInParis_Noir.mp4",
+                      "sha256":  "c0a833379d8f57f3414228abe7fee074b409da67d672dc6d7d2133d499c10272",
+                      "size":  11821045,
+                      "updatedAt":  "2026-12-31T20:33:58Z"
                   },
                   {
                       "path":  "panel_b/landmarks.json",
