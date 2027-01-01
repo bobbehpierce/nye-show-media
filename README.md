@@ -1,5 +1,11 @@
 # NYE 2026 Show Media Auto-Sync (`nye-show-media`)
 
+## Quick Show-Night Downloads
+- **[Download NYE Countdown App (`NYE_Countdown_Portable.zip`)](https://drive.google.com/file/d/14ONnubrmQ2IJQHhQDWCZ8WoSlDin4scs/view?usp=drivesdk)** *(128 MB portable Windows `.exe` — extract & run `NYE Countdown.exe`)*
+- **[Download Standalone 1080p Noir TV Loop MP4](https://raw.githubusercontent.com/bobbehpierce/nye-show-media/main/tv/NYE_TV_KissMeInParis_Noir_1080p_30s.mp4)**
+
+---
+
 Zero-login public media dropbox for **NYE Mapper v2.0** (`Mapper.exe`).
 
 ## Folder Structure (1:1 Master Canvas)
